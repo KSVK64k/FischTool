@@ -1,0 +1,19 @@
+{
+  "CastLeadMs": 40,
+  "CastTimeoutMs": 8000,
+  "AfterCastMs": 1200,
+  "AfterCatchMs": 500,
+  "ShakeTimeoutMs": 20000,
+  "ShakeMode": "Click",
+  "NavigationKey": "\\",
+  "ShakeIntervalMs": 80,
+  "FishColor": "434B5B",
+  "FishTolerance": 6,
+  "WhiteMin": 235,
+  "Damping": 0.60,
+  "FishLead": 0.10,
+  "BarWidths": [0.48, 0.38, 0.33],
+  "ReelArea": [0.29, 0.78, 0.71, 0.92],
+  "ShakeArea": [0.21, 0.08, 0.79, 0.74],
+  "CastArea": [0.30, 0.15, 0.70, 0.85]
+}

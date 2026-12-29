@@ -1,0 +1,1945 @@
+02:18:25.9  Ready. In Roblox: F6 start/pause, F7 snapshot, F8 quit.
+02:18:33.5  Started
+02:18:33.5  Waiting for the item bar
+02:18:33.9  Item bar is back
+02:18:34.4  Casting
+02:18:35.4  Released in the green zone
+02:18:36.7  Shaking
+02:18:37.1  Reeling
+02:18:42.4  Fish was inside the bar 100% of the time
+02:18:42.4  Reel finished (1 so far)
+02:18:42.4  Waiting for the item bar
+02:18:42.8  Item bar is back
+02:18:43.3  Casting
+02:18:44.6  Released in the green zone
+02:18:45.8  Shaking
+02:18:46.3  Reeling
+02:18:52.1  Fish was inside the bar 100% of the time
+02:18:52.1  Reel finished (2 so far)
+02:18:52.1  Waiting for the item bar
+02:18:52.4  Item bar is back
+02:18:53.0  Casting
+02:18:54.0  Released in the green zone
+02:18:55.2  Shaking
+02:18:55.5  Reeling
+02:19:01.8  Fish was inside the bar 100% of the time
+02:19:01.8  Reel finished (3 so far)
+02:19:01.8  Waiting for the item bar
+02:19:02.1  Item bar is back
+02:19:02.7  Casting
+02:19:03.7  Released in the green zone
+02:19:04.9  Shaking
+02:19:05.4  Reeling
+02:19:11.4  Fish was inside the bar 100% of the time
+02:19:11.4  Reel finished (4 so far)
+02:19:11.4  Waiting for the item bar
+02:19:11.7  Item bar is back
+02:19:12.2  Casting
+02:19:14.3  Released in the green zone
+02:19:15.6  Shaking
+02:19:15.9  Reeling
+02:19:21.0  Fish was inside the bar 100% of the time
+02:19:21.0  Reel finished (5 so far)
+02:19:21.1  Waiting for the item bar
+02:19:21.4  Item bar is back
+02:19:21.9  Casting
+02:19:24.5  Released in the green zone
+02:19:25.8  Shaking
+02:19:26.1  Reeling
+02:19:35.5  Fish was inside the bar 100% of the time
+02:19:35.5  Reel finished (6 so far)
+02:19:35.5  Waiting for the item bar
+02:19:35.8  Item bar is back
+02:19:36.4  Casting
+02:19:37.5  Released in the green zone
+02:19:38.7  Shaking
+02:19:39.2  Reeling
+02:19:46.1  Fish was inside the bar 100% of the time
+02:19:46.1  Reel finished (7 so far)
+02:19:46.2  Waiting for the item bar
+02:19:46.5  Item bar is back
+02:19:47.0  Casting
+02:19:48.1  Released in the green zone
+02:19:49.4  Shaking
+02:19:49.8  Reeling
+02:19:55.2  Fish was inside the bar 100% of the time
+02:19:55.2  Reel finished (8 so far)
+02:19:55.3  Waiting for the item bar
+02:19:55.6  Item bar is back
+02:19:56.1  Casting
+02:19:57.5  Released in the green zone
+02:19:58.7  Shaking
+02:19:59.2  Reeling
+02:20:06.5  Fish was inside the bar 100% of the time
+02:20:06.5  Reel finished (9 so far)
+02:20:06.5  Waiting for the item bar
+02:20:06.8  Item bar is back
+02:20:07.3  Casting
+02:20:08.7  Released in the green zone
+02:20:09.9  Shaking
+02:20:10.3  Reeling
+02:20:16.2  Fish was inside the bar 100% of the time
+02:20:16.2  Reel finished (10 so far)
+02:20:16.3  Waiting for the item bar
+02:20:16.6  Item bar is back
+02:20:17.1  Casting
+02:20:18.3  Released in the green zone
+02:20:19.5  Shaking
+02:20:20.1  Reeling
+02:20:25.4  Fish was inside the bar 100% of the time
+02:20:25.4  Reel finished (11 so far)
+02:20:25.4  Waiting for the item bar
+02:20:25.7  Item bar is back
+02:20:26.3  Casting
+02:20:30.7  Released in the green zone
+02:20:32.0  Shaking
+02:20:32.4  Reeling
+02:20:38.0  Fish was inside the bar 100% of the time
+02:20:38.0  Reel finished (12 so far)
+02:20:38.1  Waiting for the item bar
+02:20:38.4  Item bar is back
+02:20:38.9  Casting
+02:20:45.4  Released in the green zone
+02:20:46.7  Shaking
+02:20:47.0  Reeling
+02:20:57.2  Fish was inside the bar 99% of the time
+02:20:57.2  Reel finished (13 so far)
+02:20:57.2  Waiting for the item bar
+02:20:57.6  Item bar is back
+02:20:58.1  Casting
+02:21:01.0  Released in the green zone
+02:21:02.2  Shaking
+02:21:02.7  Reeling
+02:21:07.4  Fish was inside the bar 100% of the time
+02:21:07.4  Reel finished (14 so far)
+02:21:07.4  Waiting for the item bar
+02:21:07.7  Item bar is back
+02:21:08.3  Casting
+02:21:09.3  Released in the green zone
+02:21:10.5  Shaking
+02:21:11.0  Reeling
+02:21:16.9  Fish was inside the bar 100% of the time
+02:21:16.9  Reel finished (15 so far)
+02:21:16.9  Waiting for the item bar
+02:21:17.2  Item bar is back
+02:21:17.7  Casting
+02:21:18.8  Released in the green zone
+02:21:20.0  Shaking
+02:21:20.5  Reeling
+02:21:26.2  Fish was inside the bar 100% of the time
+02:21:26.2  Reel finished (16 so far)
+02:21:26.2  Waiting for the item bar
+02:21:26.5  Item bar is back
+02:21:27.1  Casting
+02:21:28.3  Released in the green zone
+02:21:29.6  Shaking
+02:21:30.0  Reeling
+02:21:35.5  Fish was inside the bar 100% of the time
+02:21:35.5  Reel finished (17 so far)
+02:21:35.5  Waiting for the item bar
+02:21:35.9  Item bar is back
+02:21:36.4  Casting
+02:21:37.7  Released in the green zone
+02:21:38.9  Shaking
+02:21:39.5  Reeling
+02:21:46.5  Fish was inside the bar 100% of the time
+02:21:46.5  Reel finished (18 so far)
+02:21:46.5  Waiting for the item bar
+02:21:46.9  Item bar is back
+02:21:47.4  Casting
+02:21:48.6  Released in the green zone
+02:21:49.9  Shaking
+02:21:50.3  Reeling
+02:21:54.8  Fish was inside the bar 100% of the time
+02:21:54.8  Reel finished (19 so far)
+02:21:54.8  Waiting for the item bar
+02:21:55.1  Item bar is back
+02:21:55.7  Casting
+02:21:56.7  Released in the green zone
+02:21:57.9  Shaking
+02:21:58.4  Reeling
+02:22:05.7  Fish was inside the bar 100% of the time
+02:22:05.7  Reel finished (20 so far)
+02:22:05.7  Waiting for the item bar
+02:22:06.1  Item bar is back
+02:22:06.6  Casting
+02:22:07.7  Released in the green zone
+02:22:08.9  Shaking
+02:22:09.4  Reeling
+02:22:17.1  Fish was inside the bar 100% of the time
+02:22:17.1  Reel finished (21 so far)
+02:22:17.2  Waiting for the item bar
+02:22:17.5  Item bar is back
+02:22:18.0  Casting
+02:22:19.1  Released in the green zone
+02:22:20.3  Shaking
+02:22:20.8  Reeling
+02:22:26.7  Fish was inside the bar 100% of the time
+02:22:26.7  Reel finished (22 so far)
+02:22:26.7  Waiting for the item bar
+02:22:27.1  Item bar is back
+02:22:27.6  Casting
+02:22:28.8  Released in the green zone
+02:22:30.0  Shaking
+02:22:30.6  Reeling
+02:22:35.1  Fish was inside the bar 100% of the time
+02:22:35.1  Reel finished (23 so far)
+02:22:35.2  Waiting for the item bar
+02:22:35.5  Item bar is back
+02:22:36.0  Casting
+02:22:37.0  Released in the green zone
+02:22:38.2  Shaking
+02:22:38.7  Reeling
+02:22:43.3  Fish was inside the bar 100% of the time
+02:22:43.3  Reel finished (24 so far)
+02:22:43.3  Waiting for the item bar
+02:22:43.7  Item bar is back
+02:22:44.2  Casting
+02:22:45.2  Released in the green zone
+02:22:46.4  Shaking
+02:22:47.0  Reeling
+02:22:52.7  Fish was inside the bar 100% of the time
+02:22:52.7  Reel finished (25 so far)
+02:22:52.8  Waiting for the item bar
+02:22:53.1  Item bar is back
+02:22:53.6  Casting
+02:22:54.8  Released in the green zone
+02:22:56.0  Shaking
+02:22:56.5  Reeling
+02:23:02.4  Fish was inside the bar 100% of the time
+02:23:02.4  Reel finished (26 so far)
+02:23:02.4  Waiting for the item bar
+02:23:02.7  Item bar is back
+02:23:03.3  Casting
+02:23:04.6  Released in the green zone
+02:23:05.8  Shaking
+02:23:06.3  Reeling
+02:23:11.9  Fish was inside the bar 100% of the time
+02:23:11.9  Reel finished (27 so far)
+02:23:11.9  Waiting for the item bar
+02:23:12.2  Item bar is back
+02:23:12.7  Casting
+02:23:13.7  Released in the green zone
+02:23:15.0  Shaking
+02:23:15.6  Reeling
+02:23:21.0  Fish was inside the bar 100% of the time
+02:23:21.0  Reel finished (28 so far)
+02:23:21.0  Waiting for the item bar
+02:23:21.3  Item bar is back
+02:23:21.9  Casting
+02:23:23.2  Released in the green zone
+02:23:24.4  Shaking
+02:23:24.9  Reeling
+02:23:29.5  Fish was inside the bar 100% of the time
+02:23:29.5  Reel finished (29 so far)
+02:23:29.5  Waiting for the item bar
+02:23:29.8  Item bar is back
+02:23:30.4  Casting
+02:23:31.5  Released in the green zone
+02:23:32.7  Shaking
+02:23:33.3  Reeling
+02:23:39.1  Fish was inside the bar 100% of the time
+02:23:39.1  Reel finished (30 so far)
+02:23:39.1  Waiting for the item bar
+02:23:39.4  Item bar is back
+02:23:40.0  Casting
+02:23:44.2  Power meter not found
+02:23:44.3  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-022344.png  fish=False bar=False
+02:23:45.5  Shaking
+02:23:46.2  Reeling
+02:23:50.9  Fish was inside the bar 100% of the time
+02:23:50.9  Reel finished (31 so far)
+02:23:50.9  Waiting for the item bar
+02:23:51.2  Item bar is back
+02:23:51.8  Casting
+02:23:53.1  Released in the green zone
+02:23:54.3  Shaking
+02:23:54.7  Reeling
+02:24:01.8  Fish was inside the bar 100% of the time
+02:24:01.8  Reel finished (32 so far)
+02:24:01.8  Waiting for the item bar
+02:24:02.1  Item bar is back
+02:24:02.7  Casting
+02:24:03.8  Released in the green zone
+02:24:05.0  Shaking
+02:24:05.5  Reeling
+02:24:10.9  Fish was inside the bar 100% of the time
+02:24:10.9  Reel finished (33 so far)
+02:24:10.9  Waiting for the item bar
+02:24:11.3  Item bar is back
+02:24:11.8  Casting
+02:24:13.0  Released in the green zone
+02:24:14.2  Shaking
+02:24:14.7  Reeling
+02:24:20.9  Fish was inside the bar 100% of the time
+02:24:20.9  Reel finished (34 so far)
+02:24:21.0  Waiting for the item bar
+02:24:21.3  Item bar is back
+02:24:21.8  Casting
+02:24:23.0  Released in the green zone
+02:24:24.3  Shaking
+02:24:24.8  Reeling
+02:24:32.7  Fish was inside the bar 100% of the time
+02:24:32.7  Reel finished (35 so far)
+02:24:32.7  Waiting for the item bar
+02:24:33.0  Item bar is back
+02:24:33.6  Casting
+02:24:34.6  Released in the green zone
+02:24:35.8  Shaking
+02:24:36.2  Reeling
+02:24:41.6  Fish was inside the bar 100% of the time
+02:24:41.6  Reel finished (36 so far)
+02:24:41.7  Waiting for the item bar
+02:24:42.0  Item bar is back
+02:24:42.5  Casting
+02:24:43.6  Released in the green zone
+02:24:44.8  Shaking
+02:24:45.4  Reeling
+02:24:49.9  Fish was inside the bar 100% of the time
+02:24:49.9  Reel finished (37 so far)
+02:24:49.9  Waiting for the item bar
+02:24:50.2  Item bar is back
+02:24:50.8  Casting
+02:24:51.8  Released in the green zone
+02:24:53.1  Shaking
+02:24:53.5  Reeling
+02:24:58.9  Fish was inside the bar 100% of the time
+02:24:58.9  Reel finished (38 so far)
+02:24:58.9  Waiting for the item bar
+02:24:59.2  Item bar is back
+02:24:59.7  Casting
+02:25:00.9  Released in the green zone
+02:25:02.1  Shaking
+02:25:02.7  Reeling
+02:25:08.6  Fish was inside the bar 100% of the time
+02:25:08.6  Reel finished (39 so far)
+02:25:08.6  Waiting for the item bar
+02:25:08.9  Item bar is back
+02:25:09.5  Casting
+02:25:10.5  Released in the green zone
+02:25:11.7  Shaking
+02:25:12.1  Reeling
+02:25:18.7  Fish was inside the bar 100% of the time
+02:25:18.7  Reel finished (40 so far)
+02:25:18.7  Waiting for the item bar
+02:25:19.0  Item bar is back
+02:25:19.6  Casting
+02:25:20.9  Released in the green zone
+02:25:22.1  Shaking
+02:25:22.6  Reeling
+02:25:28.4  Fish was inside the bar 100% of the time
+02:25:28.4  Reel finished (41 so far)
+02:25:28.4  Waiting for the item bar
+02:25:28.8  Item bar is back
+02:25:29.3  Casting
+02:25:30.5  Released in the green zone
+02:25:31.7  Shaking
+02:25:32.1  Reeling
+02:25:39.2  Fish was inside the bar 100% of the time
+02:25:39.2  Reel finished (42 so far)
+02:25:39.2  Waiting for the item bar
+02:25:39.6  Item bar is back
+02:25:40.1  Casting
+02:25:41.2  Released in the green zone
+02:25:42.4  Shaking
+02:25:42.9  Reeling
+02:25:48.3  Fish was inside the bar 100% of the time
+02:25:48.3  Reel finished (43 so far)
+02:25:48.3  Waiting for the item bar
+02:25:48.6  Item bar is back
+02:25:49.1  Casting
+02:25:50.3  Released in the green zone
+02:25:51.5  Shaking
+02:25:52.0  Reeling
+02:25:57.9  Fish was inside the bar 100% of the time
+02:25:57.9  Reel finished (44 so far)
+02:25:57.9  Waiting for the item bar
+02:25:58.2  Item bar is back
+02:25:58.8  Casting
+02:26:01.2  Released in the green zone
+02:26:02.4  Shaking
+02:26:02.9  Reeling
+02:26:08.8  Fish was inside the bar 100% of the time
+02:26:08.8  Reel finished (45 so far)
+02:26:08.8  Waiting for the item bar
+02:26:09.2  Item bar is back
+02:26:09.7  Casting
+02:26:11.0  Released in the green zone
+02:26:12.2  Shaking
+02:26:12.7  Reeling
+02:26:19.3  Fish was inside the bar 100% of the time
+02:26:19.3  Reel finished (46 so far)
+02:26:19.4  Waiting for the item bar
+02:26:19.7  Item bar is back
+02:26:20.2  Casting
+02:26:20.6  A reel is already running
+02:26:20.6  Reeling
+02:26:27.1  Fish was inside the bar 100% of the time
+02:26:27.1  Reel finished (47 so far)
+02:26:27.1  Waiting for the item bar
+02:26:27.4  Item bar is back
+02:26:27.9  Casting
+02:26:28.9  Released in the green zone
+02:26:30.1  Shaking
+02:26:30.5  Reeling
+02:26:34.9  Fish was inside the bar 100% of the time
+02:26:34.9  Reel finished (48 so far)
+02:26:35.0  Waiting for the item bar
+02:26:35.3  Item bar is back
+02:26:35.8  Casting
+02:26:37.1  Released in the green zone
+02:26:38.3  Shaking
+02:26:38.8  Reeling
+02:26:45.3  Fish was inside the bar 100% of the time
+02:26:45.3  Reel finished (49 so far)
+02:26:45.3  Waiting for the item bar
+02:26:45.7  Item bar is back
+02:26:46.2  Casting
+02:26:50.4  Power meter not found
+02:26:50.5  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-022650.png  fish=False bar=False
+02:26:51.7  Shaking
+02:26:52.5  Reeling
+02:26:57.1  Fish was inside the bar 100% of the time
+02:26:57.1  Reel finished (50 so far)
+02:26:57.1  Waiting for the item bar
+02:26:57.4  Item bar is back
+02:26:58.0  Casting
+02:26:59.1  Released in the green zone
+02:27:00.3  Shaking
+02:27:00.8  Reeling
+02:27:06.1  Fish was inside the bar 100% of the time
+02:27:06.1  Reel finished (51 so far)
+02:27:06.1  Waiting for the item bar
+02:27:06.4  Item bar is back
+02:27:06.9  Casting
+02:27:08.1  Released in the green zone
+02:27:09.3  Shaking
+02:27:09.9  Reeling
+02:27:15.3  Fish was inside the bar 100% of the time
+02:27:15.3  Reel finished (52 so far)
+02:27:15.3  Waiting for the item bar
+02:27:15.6  Item bar is back
+02:27:16.2  Casting
+02:27:17.2  Released in the green zone
+02:27:18.4  Shaking
+02:27:18.9  Reeling
+02:27:26.5  Fish was inside the bar 100% of the time
+02:27:26.5  Reel finished (53 so far)
+02:27:26.6  Waiting for the item bar
+02:27:26.9  Item bar is back
+02:27:27.4  Casting
+02:27:28.6  Released in the green zone
+02:27:29.9  Shaking
+02:27:30.3  Reeling
+02:27:37.0  Fish was inside the bar 100% of the time
+02:27:37.0  Reel finished (54 so far)
+02:27:37.0  Waiting for the item bar
+02:27:37.4  Item bar is back
+02:27:37.9  Casting
+02:27:38.9  Released in the green zone
+02:27:40.1  Shaking
+02:27:40.7  Reeling
+02:27:46.7  Fish was inside the bar 100% of the time
+02:27:46.7  Reel finished (55 so far)
+02:27:46.7  Waiting for the item bar
+02:27:47.1  Item bar is back
+02:27:47.6  Casting
+02:27:48.7  Released in the green zone
+02:27:49.9  Shaking
+02:27:50.4  Reeling
+02:27:55.8  Fish was inside the bar 100% of the time
+02:27:55.8  Reel finished (56 so far)
+02:27:55.8  Waiting for the item bar
+02:27:56.1  Item bar is back
+02:27:56.7  Casting
+02:27:57.7  Released in the green zone
+02:27:58.9  Shaking
+02:27:59.5  Reeling
+02:28:06.5  Fish was inside the bar 100% of the time
+02:28:06.5  Reel finished (57 so far)
+02:28:06.5  Waiting for the item bar
+02:28:06.8  Item bar is back
+02:28:07.4  Casting
+02:28:08.7  Released in the green zone
+02:28:10.0  Shaking
+02:28:10.6  Reeling
+02:28:17.7  Fish was inside the bar 100% of the time
+02:28:17.7  Reel finished (58 so far)
+02:28:17.7  Waiting for the item bar
+02:28:18.0  Item bar is back
+02:28:18.5  Casting
+02:28:26.5  Released in the green zone
+02:28:27.8  Shaking
+02:28:28.3  Reeling
+02:28:34.2  Fish was inside the bar 100% of the time
+02:28:34.2  Reel finished (59 so far)
+02:28:34.2  Waiting for the item bar
+02:28:34.5  Item bar is back
+02:28:35.1  Casting
+02:28:39.2  Power meter not found
+02:28:39.3  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-022839.png  fish=False bar=False
+02:28:40.6  Shaking
+02:28:41.4  Reeling
+02:28:45.8  Fish was inside the bar 100% of the time
+02:28:45.8  Reel finished (60 so far)
+02:28:45.8  Waiting for the item bar
+02:28:46.2  Item bar is back
+02:28:46.7  Casting
+02:28:49.2  Released in the green zone
+02:28:50.5  Shaking
+02:28:51.0  Reeling
+02:28:58.7  Fish was inside the bar 100% of the time
+02:28:58.7  Reel finished (61 so far)
+02:28:58.7  Waiting for the item bar
+02:28:59.0  Item bar is back
+02:28:59.5  Casting
+02:29:00.5  Released in the green zone
+02:29:01.7  Shaking
+02:29:02.3  Reeling
+02:29:07.8  Fish was inside the bar 100% of the time
+02:29:07.8  Reel finished (62 so far)
+02:29:07.8  Waiting for the item bar
+02:29:08.1  Item bar is back
+02:29:08.6  Casting
+02:29:10.1  Released in the green zone
+02:29:11.3  Shaking
+02:29:11.9  Reeling
+02:29:16.3  Fish was inside the bar 100% of the time
+02:29:16.3  Reel finished (63 so far)
+02:29:16.3  Waiting for the item bar
+02:29:16.7  Item bar is back
+02:29:17.2  Casting
+02:29:18.2  Released in the green zone
+02:29:19.5  Shaking
+02:29:20.1  Reeling
+02:29:28.3  Fish was inside the bar 90% of the time
+02:29:28.3  Reel finished (64 so far)
+02:29:28.4  Waiting for the item bar
+02:29:28.7  Item bar is back
+02:29:29.2  Casting
+02:29:30.5  Released in the green zone
+02:29:31.7  Shaking
+02:29:32.2  Reeling
+02:29:37.8  Fish was inside the bar 100% of the time
+02:29:37.8  Reel finished (65 so far)
+02:29:37.8  Waiting for the item bar
+02:29:38.2  Item bar is back
+02:29:38.7  Casting
+02:29:39.8  Released in the green zone
+02:29:41.0  Shaking
+02:29:41.4  Reeling
+02:29:47.2  Fish was inside the bar 100% of the time
+02:29:47.2  Reel finished (66 so far)
+02:29:47.2  Waiting for the item bar
+02:29:47.5  Item bar is back
+02:29:48.1  Casting
+02:29:49.4  Released in the green zone
+02:29:50.6  Shaking
+02:29:51.1  Reeling
+02:29:56.9  Fish was inside the bar 100% of the time
+02:29:56.9  Reel finished (67 so far)
+02:29:56.9  Waiting for the item bar
+02:29:57.3  Item bar is back
+02:29:57.8  Casting
+02:29:58.9  Released in the green zone
+02:30:00.1  Shaking
+02:30:00.6  Reeling
+02:30:05.3  Fish was inside the bar 100% of the time
+02:30:05.3  Reel finished (68 so far)
+02:30:05.3  Waiting for the item bar
+02:30:05.6  Item bar is back
+02:30:06.2  Casting
+02:30:07.2  Released in the green zone
+02:30:08.5  Shaking
+02:30:09.0  Reeling
+02:30:14.5  Fish was inside the bar 100% of the time
+02:30:14.5  Reel finished (69 so far)
+02:30:14.5  Waiting for the item bar
+02:30:14.9  Item bar is back
+02:30:15.4  Casting
+02:30:16.5  Released in the green zone
+02:30:17.7  Shaking
+02:30:18.0  Reeling
+02:30:23.7  Fish was inside the bar 100% of the time
+02:30:23.7  Reel finished (70 so far)
+02:30:23.7  Waiting for the item bar
+02:30:24.0  Item bar is back
+02:30:24.5  Casting
+02:30:28.7  Power meter not found
+02:30:28.8  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-023028.png  fish=False bar=False
+02:30:30.0  Shaking
+02:30:30.8  Reeling
+02:30:35.4  Fish was inside the bar 100% of the time
+02:30:35.4  Reel finished (71 so far)
+02:30:35.4  Waiting for the item bar
+02:30:35.7  Item bar is back
+02:30:36.2  Casting
+02:30:43.7  Released in the green zone
+02:30:44.9  Shaking
+02:30:45.4  Reeling
+02:30:52.8  Fish was inside the bar 100% of the time
+02:30:52.8  Reel finished (72 so far)
+02:30:52.8  Waiting for the item bar
+02:30:53.1  Item bar is back
+02:30:53.6  Casting
+02:30:54.7  Released in the green zone
+02:30:55.9  Shaking
+02:30:56.6  Reeling
+02:31:01.2  Fish was inside the bar 100% of the time
+02:31:01.2  Reel finished (73 so far)
+02:31:01.2  Waiting for the item bar
+02:31:01.5  Item bar is back
+02:31:02.0  Casting
+02:31:03.3  Released in the green zone
+02:31:04.5  Shaking
+02:31:05.1  Reeling
+02:31:11.0  Fish was inside the bar 100% of the time
+02:31:11.0  Reel finished (74 so far)
+02:31:11.0  Waiting for the item bar
+02:31:11.3  Item bar is back
+02:31:11.8  Casting
+02:31:12.9  Released in the green zone
+02:31:14.1  Shaking
+02:31:14.7  Reeling
+02:31:20.6  Fish was inside the bar 100% of the time
+02:31:20.6  Reel finished (75 so far)
+02:31:20.7  Waiting for the item bar
+02:31:21.0  Item bar is back
+02:31:21.5  Casting
+02:31:22.6  Released in the green zone
+02:31:23.8  Shaking
+02:31:24.3  Reeling
+02:31:30.4  Fish was inside the bar 100% of the time
+02:31:30.4  Reel finished (76 so far)
+02:31:30.4  Waiting for the item bar
+02:31:30.7  Item bar is back
+02:31:31.3  Casting
+02:31:32.3  Released in the green zone
+02:31:33.6  Shaking
+02:31:34.0  Reeling
+02:31:38.6  Fish was inside the bar 100% of the time
+02:31:38.6  Reel finished (77 so far)
+02:31:38.7  Waiting for the item bar
+02:31:39.0  Item bar is back
+02:31:39.5  Casting
+02:31:40.5  Released in the green zone
+02:31:41.7  Shaking
+02:31:42.3  Reeling
+02:31:47.4  Fish was inside the bar 100% of the time
+02:31:47.4  Reel finished (78 so far)
+02:31:47.4  Waiting for the item bar
+02:31:47.7  Item bar is back
+02:31:48.2  Casting
+02:31:49.5  Released in the green zone
+02:31:50.7  Shaking
+02:31:51.0  Reeling
+02:31:58.3  Fish was inside the bar 96% of the time
+02:31:58.3  Reel finished (79 so far)
+02:31:58.3  Waiting for the item bar
+02:31:58.6  Item bar is back
+02:31:59.1  Casting
+02:32:00.4  Released in the green zone
+02:32:01.6  Shaking
+02:32:02.2  Reeling
+02:32:07.5  Fish was inside the bar 100% of the time
+02:32:07.5  Reel finished (80 so far)
+02:32:07.5  Waiting for the item bar
+02:32:07.8  Item bar is back
+02:32:08.3  Casting
+02:32:09.6  Released in the green zone
+02:32:10.3  Paused. Press F6 in Roblox to continue.
+02:33:14.2  Started
+02:33:14.2  Waiting for the item bar
+02:33:16.6  Item bar is back
+02:33:17.1  Casting
+02:33:18.2  Released in the green zone
+02:33:19.5  Shaking
+02:33:20.0  Reeling
+02:33:24.5  Fish was inside the bar 100% of the time
+02:33:24.5  Reel finished (81 so far)
+02:33:24.5  Waiting for the item bar
+02:33:24.9  Item bar is back
+02:33:25.4  Casting
+02:33:26.6  Released in the green zone
+02:33:27.8  Shaking
+02:33:28.4  Reeling
+02:33:34.3  Fish was inside the bar 100% of the time
+02:33:34.3  Reel finished (82 so far)
+02:33:34.4  Waiting for the item bar
+02:33:34.7  Item bar is back
+02:33:35.2  Casting
+02:33:41.9  Released in the green zone
+02:33:43.2  Shaking
+02:33:43.5  Reeling
+02:33:49.6  Fish was inside the bar 100% of the time
+02:33:49.6  Reel finished (83 so far)
+02:33:49.7  Waiting for the item bar
+02:33:50.0  Item bar is back
+02:33:50.5  Casting
+02:33:51.5  Released in the green zone
+02:33:52.8  Shaking
+02:33:55.2  The line is not in the water, recasting
+02:33:55.2  Waiting for the item bar
+02:33:55.5  Item bar is back
+02:33:56.0  Casting
+02:33:57.2  Released in the green zone
+02:33:58.4  Shaking
+02:33:58.9  Reeling
+02:34:04.7  Fish was inside the bar 100% of the time
+02:34:04.7  Reel finished (84 so far)
+02:34:04.8  Waiting for the item bar
+02:34:05.1  Item bar is back
+02:34:05.6  Casting
+02:34:07.1  Released in the green zone
+02:34:08.3  Shaking
+02:34:08.8  Reeling
+02:34:13.1  Fish was inside the bar 100% of the time
+02:34:13.1  Reel finished (85 so far)
+02:34:13.1  Waiting for the item bar
+02:34:13.4  Item bar is back
+02:34:14.0  Casting
+02:34:15.2  Released in the green zone
+02:34:16.4  Shaking
+02:34:16.8  Reeling
+02:34:22.7  Fish was inside the bar 100% of the time
+02:34:22.7  Reel finished (86 so far)
+02:34:22.7  Waiting for the item bar
+02:34:23.0  Item bar is back
+02:34:23.5  Casting
+02:34:24.7  Released in the green zone
+02:34:25.9  Shaking
+02:34:26.3  Reeling
+02:34:32.5  Fish was inside the bar 100% of the time
+02:34:32.5  Reel finished (87 so far)
+02:34:32.5  Waiting for the item bar
+02:34:32.8  Item bar is back
+02:34:33.4  Casting
+02:34:37.6  Power meter not found
+02:34:37.7  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-023437.png  fish=False bar=False
+02:34:38.9  Shaking
+02:34:39.7  Reeling
+02:34:45.0  Fish was inside the bar 100% of the time
+02:34:45.0  Reel finished (88 so far)
+02:34:45.0  Waiting for the item bar
+02:34:45.3  Item bar is back
+02:34:45.9  Casting
+02:34:47.2  Released in the green zone
+02:34:48.4  Shaking
+02:34:49.0  Reeling
+02:34:53.5  Fish was inside the bar 100% of the time
+02:34:53.5  Reel finished (89 so far)
+02:34:53.5  Waiting for the item bar
+02:34:53.8  Item bar is back
+02:34:54.4  Casting
+02:34:58.5  Power meter not found
+02:34:58.6  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-023458.png  fish=False bar=False
+02:34:59.9  Shaking
+02:35:00.6  Reeling
+02:35:06.2  Fish was inside the bar 100% of the time
+02:35:06.2  Reel finished (90 so far)
+02:35:06.2  Waiting for the item bar
+02:35:06.5  Item bar is back
+02:35:07.0  Casting
+02:35:08.0  Released in the green zone
+02:35:09.2  Shaking
+02:35:09.7  Reeling
+02:35:15.4  Fish was inside the bar 100% of the time
+02:35:15.4  Reel finished (91 so far)
+02:35:15.4  Waiting for the item bar
+02:35:15.7  Item bar is back
+02:35:16.2  Casting
+02:35:17.3  Released in the green zone
+02:35:18.5  Shaking
+02:35:18.9  Reeling
+02:35:26.4  Fish was inside the bar 100% of the time
+02:35:26.4  Reel finished (92 so far)
+02:35:26.4  Waiting for the item bar
+02:35:26.8  Item bar is back
+02:35:27.3  Casting
+02:35:28.3  Released in the green zone
+02:35:29.5  Shaking
+02:35:29.9  Reeling
+02:35:35.8  Fish was inside the bar 100% of the time
+02:35:35.8  Reel finished (93 so far)
+02:35:35.8  Waiting for the item bar
+02:35:36.1  Item bar is back
+02:35:36.7  Casting
+02:35:37.8  Released in the green zone
+02:35:39.0  Shaking
+02:35:39.4  Reeling
+02:35:45.3  Fish was inside the bar 100% of the time
+02:35:45.3  Reel finished (94 so far)
+02:35:45.3  Waiting for the item bar
+02:35:45.6  Item bar is back
+02:35:46.2  Casting
+02:35:47.6  Released in the green zone
+02:35:48.8  Shaking
+02:35:49.4  Reeling
+02:35:54.0  Fish was inside the bar 100% of the time
+02:35:54.0  Reel finished (95 so far)
+02:35:54.0  Waiting for the item bar
+02:35:54.3  Item bar is back
+02:35:54.8  Casting
+02:35:58.9  Released in the green zone
+02:36:00.1  Shaking
+02:36:00.6  Reeling
+02:36:06.0  Fish was inside the bar 100% of the time
+02:36:06.0  Reel finished (96 so far)
+02:36:06.0  Waiting for the item bar
+02:36:06.4  Item bar is back
+02:36:06.9  Casting
+02:36:07.9  Released in the green zone
+02:36:09.2  Shaking
+02:36:09.6  Reeling
+02:36:15.2  Fish was inside the bar 100% of the time
+02:36:15.2  Reel finished (97 so far)
+02:36:15.2  Waiting for the item bar
+02:36:15.5  Item bar is back
+02:36:16.1  Casting
+02:36:17.1  Released in the green zone
+02:36:18.3  Shaking
+02:36:19.0  Reeling
+02:36:24.2  Fish was inside the bar 100% of the time
+02:36:24.2  Reel finished (98 so far)
+02:36:24.2  Waiting for the item bar
+02:36:24.6  Item bar is back
+02:36:25.1  Casting
+02:36:26.1  Released in the green zone
+02:36:27.3  Shaking
+02:36:27.9  Reeling
+02:36:33.5  Fish was inside the bar 100% of the time
+02:36:33.5  Reel finished (99 so far)
+02:36:33.6  Waiting for the item bar
+02:36:33.9  Item bar is back
+02:36:34.4  Casting
+02:36:35.8  Released in the green zone
+02:36:37.0  Shaking
+02:36:37.3  Reeling
+02:36:50.6  Fish was inside the bar 100% of the time
+02:36:50.6  Reel finished (100 so far)
+02:36:50.6  Waiting for the item bar
+02:36:50.9  Item bar is back
+02:36:51.4  Casting
+02:36:52.7  Released in the green zone
+02:36:53.9  Shaking
+02:36:54.4  Reeling
+02:36:59.9  Fish was inside the bar 100% of the time
+02:36:59.9  Reel finished (101 so far)
+02:36:59.9  Waiting for the item bar
+02:37:00.2  Item bar is back
+02:37:00.7  Casting
+02:37:02.1  Released in the green zone
+02:37:03.3  Shaking
+02:37:03.9  Reeling
+02:37:08.7  Fish was inside the bar 100% of the time
+02:37:08.7  Reel finished (102 so far)
+02:37:08.7  Waiting for the item bar
+02:37:09.0  Item bar is back
+02:37:09.6  Casting
+02:37:10.8  Released in the green zone
+02:37:12.0  Shaking
+02:37:12.4  Reeling
+02:37:18.8  Fish was inside the bar 100% of the time
+02:37:18.8  Reel finished (103 so far)
+02:37:18.9  Waiting for the item bar
+02:37:19.2  Item bar is back
+02:37:19.7  Casting
+02:37:20.8  Released in the green zone
+02:37:22.0  Shaking
+02:37:22.4  Reeling
+02:37:28.3  Fish was inside the bar 100% of the time
+02:37:28.3  Reel finished (104 so far)
+02:37:28.3  Waiting for the item bar
+02:37:28.6  Item bar is back
+02:37:29.2  Casting
+02:37:30.4  Released in the green zone
+02:37:31.6  Shaking
+02:37:32.1  Reeling
+02:37:38.7  Fish was inside the bar 100% of the time
+02:37:38.7  Reel finished (105 so far)
+02:37:38.7  Waiting for the item bar
+02:37:39.0  Item bar is back
+02:37:39.6  Casting
+02:37:40.7  Released in the green zone
+02:37:41.9  Shaking
+02:37:42.2  Reeling
+02:37:47.9  Fish was inside the bar 100% of the time
+02:37:47.9  Reel finished (106 so far)
+02:37:48.0  Waiting for the item bar
+02:37:48.3  Item bar is back
+02:37:48.8  Casting
+02:37:50.0  Released in the green zone
+02:37:51.2  Shaking
+02:37:51.6  Reeling
+02:37:56.4  Fish was inside the bar 100% of the time
+02:37:56.4  Reel finished (107 so far)
+02:37:56.4  Waiting for the item bar
+02:37:56.8  Item bar is back
+02:37:57.3  Casting
+02:37:58.2  Released in the green zone
+02:37:59.4  Shaking
+02:37:59.9  Reeling
+02:38:05.7  Fish was inside the bar 100% of the time
+02:38:05.7  Reel finished (108 so far)
+02:38:05.7  Waiting for the item bar
+02:38:06.0  Item bar is back
+02:38:06.6  Casting
+02:38:07.6  Released in the green zone
+02:38:08.8  Shaking
+02:38:09.4  Reeling
+02:38:15.3  Fish was inside the bar 100% of the time
+02:38:15.3  Reel finished (109 so far)
+02:38:15.4  Waiting for the item bar
+02:38:15.7  Item bar is back
+02:38:16.2  Casting
+02:38:17.5  Released in the green zone
+02:38:18.8  Shaking
+02:38:19.1  Reeling
+02:38:24.8  Fish was inside the bar 100% of the time
+02:38:24.8  Reel finished (110 so far)
+02:38:24.8  Waiting for the item bar
+02:38:25.1  Item bar is back
+02:38:25.7  Casting
+02:38:26.9  Released in the green zone
+02:38:28.1  Shaking
+02:38:28.7  Reeling
+02:38:34.8  Fish was inside the bar 99% of the time
+02:38:34.8  Reel finished (111 so far)
+02:38:34.8  Waiting for the item bar
+02:38:35.2  Item bar is back
+02:38:35.7  Casting
+02:38:36.8  Released in the green zone
+02:38:38.1  Shaking
+02:38:38.5  Reeling
+02:38:44.1  Fish was inside the bar 100% of the time
+02:38:44.1  Reel finished (112 so far)
+02:38:44.1  Waiting for the item bar
+02:38:44.4  Item bar is back
+02:38:45.0  Casting
+02:38:46.0  Released in the green zone
+02:38:47.2  Shaking
+02:38:47.6  Reeling
+02:38:53.6  Fish was inside the bar 100% of the time
+02:38:53.6  Reel finished (113 so far)
+02:38:53.6  Waiting for the item bar
+02:38:54.0  Item bar is back
+02:38:54.5  Casting
+02:38:55.5  Released in the green zone
+02:38:56.7  Shaking
+02:38:57.0  Reeling
+02:39:01.7  Fish was inside the bar 100% of the time
+02:39:01.7  Reel finished (114 so far)
+02:39:01.7  Waiting for the item bar
+02:39:02.0  Item bar is back
+02:39:02.6  Casting
+02:39:09.5  Released in the green zone
+02:39:10.7  Shaking
+02:39:11.2  Reeling
+02:39:17.5  Fish was inside the bar 100% of the time
+02:39:17.5  Reel finished (115 so far)
+02:39:17.5  Waiting for the item bar
+02:39:17.9  Item bar is back
+02:39:18.4  Casting
+02:39:19.3  Released in the green zone
+02:39:20.5  Shaking
+02:39:20.9  Reeling
+02:39:26.8  Fish was inside the bar 100% of the time
+02:39:26.8  Reel finished (116 so far)
+02:39:26.8  Waiting for the item bar
+02:39:27.2  Item bar is back
+02:39:27.7  Casting
+02:39:28.7  Released in the green zone
+02:39:29.9  Shaking
+02:39:30.3  Reeling
+02:39:36.2  Fish was inside the bar 100% of the time
+02:39:36.2  Reel finished (117 so far)
+02:39:36.3  Waiting for the item bar
+02:39:36.6  Item bar is back
+02:39:37.1  Casting
+02:39:38.5  Released in the green zone
+02:39:39.7  Shaking
+02:39:40.3  Reeling
+02:39:44.9  Fish was inside the bar 100% of the time
+02:39:44.9  Reel finished (118 so far)
+02:39:44.9  Waiting for the item bar
+02:39:45.2  Item bar is back
+02:39:45.8  Casting
+02:39:47.1  Released in the green zone
+02:39:48.3  Shaking
+02:39:48.8  Reeling
+02:39:54.9  Fish was inside the bar 100% of the time
+02:39:54.9  Reel finished (119 so far)
+02:39:55.0  Waiting for the item bar
+02:39:55.3  Item bar is back
+02:39:55.8  Casting
+02:39:56.9  Released in the green zone
+02:39:58.1  Shaking
+02:39:58.5  Reeling
+02:40:04.2  Fish was inside the bar 100% of the time
+02:40:04.2  Reel finished (120 so far)
+02:40:04.2  Waiting for the item bar
+02:40:04.6  Item bar is back
+02:40:05.1  Casting
+02:40:06.1  Released in the green zone
+02:40:07.3  Shaking
+02:40:07.8  Reeling
+02:40:15.6  Fish was inside the bar 100% of the time
+02:40:15.6  Reel finished (121 so far)
+02:40:15.6  Waiting for the item bar
+02:40:15.9  Item bar is back
+02:40:16.4  Casting
+02:40:17.5  Released in the green zone
+02:40:18.7  Shaking
+02:40:19.1  Reeling
+02:40:24.9  Fish was inside the bar 100% of the time
+02:40:24.9  Reel finished (122 so far)
+02:40:24.9  Waiting for the item bar
+02:40:25.3  Item bar is back
+02:40:25.8  Casting
+02:40:27.9  Released in the green zone
+02:40:29.1  Shaking
+02:40:29.6  Reeling
+02:40:36.3  Fish was inside the bar 100% of the time
+02:40:36.3  Reel finished (123 so far)
+02:40:36.4  Waiting for the item bar
+02:40:36.7  Item bar is back
+02:40:37.2  Casting
+02:40:38.2  Released in the green zone
+02:40:39.5  Shaking
+02:40:40.0  Reeling
+02:40:45.5  Fish was inside the bar 100% of the time
+02:40:45.5  Reel finished (124 so far)
+02:40:45.5  Waiting for the item bar
+02:40:45.9  Item bar is back
+02:40:46.4  Casting
+02:40:47.3  Released in the green zone
+02:40:48.6  Shaking
+02:40:49.1  Reeling
+02:40:53.5  Fish was inside the bar 100% of the time
+02:40:53.5  Reel finished (125 so far)
+02:40:53.5  Waiting for the item bar
+02:40:53.8  Item bar is back
+02:40:54.4  Casting
+02:40:55.3  Released in the green zone
+02:40:56.6  Shaking
+02:40:57.1  Reeling
+02:41:03.0  Fish was inside the bar 100% of the time
+02:41:03.0  Reel finished (126 so far)
+02:41:03.0  Waiting for the item bar
+02:41:03.3  Item bar is back
+02:41:03.8  Casting
+02:41:04.9  Released in the green zone
+02:41:06.1  Shaking
+02:41:06.7  Reeling
+02:41:12.4  Fish was inside the bar 100% of the time
+02:41:12.4  Reel finished (127 so far)
+02:41:12.4  Waiting for the item bar
+02:41:12.7  Item bar is back
+02:41:13.2  Casting
+02:41:14.2  Released in the green zone
+02:41:15.4  Shaking
+02:41:16.0  Reeling
+02:41:20.5  Fish was inside the bar 100% of the time
+02:41:20.5  Reel finished (128 so far)
+02:41:20.5  Waiting for the item bar
+02:41:20.9  Item bar is back
+02:41:21.4  Casting
+02:41:22.4  Released in the green zone
+02:41:23.6  Shaking
+02:41:24.1  Reeling
+02:41:29.9  Fish was inside the bar 100% of the time
+02:41:29.9  Reel finished (129 so far)
+02:41:29.9  Waiting for the item bar
+02:41:30.3  Item bar is back
+02:41:30.8  Casting
+02:41:31.7  Released in the green zone
+02:41:32.9  Shaking
+02:41:33.4  Reeling
+02:41:39.0  Fish was inside the bar 100% of the time
+02:41:39.0  Reel finished (130 so far)
+02:41:39.0  Waiting for the item bar
+02:41:39.4  Item bar is back
+02:41:39.9  Casting
+02:41:40.9  Released in the green zone
+02:41:42.1  Shaking
+02:41:42.6  Reeling
+02:41:47.1  Fish was inside the bar 100% of the time
+02:41:47.1  Reel finished (131 so far)
+02:41:47.1  Waiting for the item bar
+02:41:47.4  Item bar is back
+02:41:47.9  Casting
+02:41:48.9  Released in the green zone
+02:41:50.1  Shaking
+02:41:50.5  Reeling
+02:41:56.3  Fish was inside the bar 100% of the time
+02:41:56.3  Reel finished (132 so far)
+02:41:56.3  Waiting for the item bar
+02:41:56.7  Item bar is back
+02:41:57.2  Casting
+02:41:58.2  Released in the green zone
+02:41:59.4  Shaking
+02:41:59.9  Reeling
+02:42:05.4  Fish was inside the bar 100% of the time
+02:42:05.4  Reel finished (133 so far)
+02:42:05.4  Waiting for the item bar
+02:42:05.7  Item bar is back
+02:42:06.2  Casting
+02:42:07.3  Released in the green zone
+02:42:08.5  Shaking
+02:42:09.0  Reeling
+02:42:15.1  Fish was inside the bar 100% of the time
+02:42:15.1  Reel finished (134 so far)
+02:42:15.2  Waiting for the item bar
+02:42:15.5  Item bar is back
+02:42:16.0  Casting
+02:42:17.0  Released in the green zone
+02:42:18.2  Shaking
+02:42:18.8  Reeling
+02:42:23.5  Fish was inside the bar 100% of the time
+02:42:23.5  Reel finished (135 so far)
+02:42:23.5  Waiting for the item bar
+02:42:23.8  Item bar is back
+02:42:24.3  Casting
+02:42:25.8  Released in the green zone
+02:42:27.0  Shaking
+02:42:27.6  Reeling
+02:42:33.2  Fish was inside the bar 100% of the time
+02:42:33.2  Reel finished (136 so far)
+02:42:33.2  Waiting for the item bar
+02:42:33.6  Item bar is back
+02:42:34.1  Casting
+02:42:35.2  Released in the green zone
+02:42:36.4  Shaking
+02:42:37.0  Reeling
+02:42:42.3  Fish was inside the bar 100% of the time
+02:42:42.3  Reel finished (137 so far)
+02:42:42.3  Waiting for the item bar
+02:42:42.7  Item bar is back
+02:42:43.2  Casting
+02:42:44.3  Released in the green zone
+02:42:45.5  Shaking
+02:42:45.9  Reeling
+02:42:51.0  Fish was inside the bar 100% of the time
+02:42:51.0  Reel finished (138 so far)
+02:42:51.1  Waiting for the item bar
+02:42:51.4  Item bar is back
+02:42:51.9  Casting
+02:42:53.2  Released in the green zone
+02:42:54.4  Shaking
+02:42:54.9  Reeling
+02:43:00.4  Fish was inside the bar 100% of the time
+02:43:00.4  Reel finished (139 so far)
+02:43:00.4  Waiting for the item bar
+02:43:00.7  Item bar is back
+02:43:01.3  Casting
+02:43:02.7  Released in the green zone
+02:43:03.9  Shaking
+02:43:04.3  Reeling
+02:43:10.6  Fish was inside the bar 100% of the time
+02:43:10.6  Reel finished (140 so far)
+02:43:10.6  Waiting for the item bar
+02:43:10.9  Item bar is back
+02:43:11.5  Casting
+02:43:12.4  Released in the green zone
+02:43:13.6  Shaking
+02:43:14.1  Reeling
+02:43:21.4  Fish was inside the bar 97% of the time
+02:43:21.4  Reel finished (141 so far)
+02:43:21.4  Waiting for the item bar
+02:43:21.7  Item bar is back
+02:43:22.2  Casting
+02:43:23.8  Released in the green zone
+02:43:25.0  Shaking
+02:43:25.6  Reeling
+02:43:31.1  Fish was inside the bar 100% of the time
+02:43:31.1  Reel finished (142 so far)
+02:43:31.2  Waiting for the item bar
+02:43:31.5  Item bar is back
+02:43:32.0  Casting
+02:43:33.6  Released in the green zone
+02:43:34.8  Shaking
+02:43:35.1  Reeling
+02:43:40.6  Fish was inside the bar 100% of the time
+02:43:40.6  Reel finished (143 so far)
+02:43:40.6  Waiting for the item bar
+02:43:41.0  Item bar is back
+02:43:41.5  Casting
+02:43:42.8  Released in the green zone
+02:43:44.0  Shaking
+02:43:44.5  Reeling
+02:43:49.6  Fish was inside the bar 100% of the time
+02:43:49.6  Reel finished (144 so far)
+02:43:49.7  Waiting for the item bar
+02:43:50.0  Item bar is back
+02:43:50.5  Casting
+02:43:51.6  Released in the green zone
+02:43:52.8  Shaking
+02:43:53.4  Reeling
+02:43:57.6  Fish was inside the bar 100% of the time
+02:43:57.6  Reel finished (145 so far)
+02:43:57.6  Waiting for the item bar
+02:43:58.0  Item bar is back
+02:43:58.5  Casting
+02:43:59.6  Released in the green zone
+02:44:00.8  Shaking
+02:44:01.4  Reeling
+02:44:06.4  Fish was inside the bar 100% of the time
+02:44:06.4  Reel finished (146 so far)
+02:44:06.4  Waiting for the item bar
+02:44:06.8  Item bar is back
+02:44:07.3  Casting
+02:44:08.6  Released in the green zone
+02:44:09.9  Shaking
+02:44:10.2  Reeling
+02:44:15.7  Fish was inside the bar 100% of the time
+02:44:15.7  Reel finished (147 so far)
+02:44:15.7  Waiting for the item bar
+02:44:16.0  Item bar is back
+02:44:16.6  Casting
+02:44:17.9  Released in the green zone
+02:44:19.1  Shaking
+02:44:19.7  Reeling
+02:44:25.7  Fish was inside the bar 100% of the time
+02:44:25.7  Reel finished (148 so far)
+02:44:25.7  Waiting for the item bar
+02:44:26.0  Item bar is back
+02:44:26.5  Casting
+02:44:27.8  Released in the green zone
+02:44:29.0  Shaking
+02:44:29.6  Reeling
+02:44:34.2  Fish was inside the bar 100% of the time
+02:44:34.2  Reel finished (149 so far)
+02:44:34.2  Waiting for the item bar
+02:44:34.6  Item bar is back
+02:44:35.1  Casting
+02:44:36.4  Released in the green zone
+02:44:37.7  Shaking
+02:44:38.2  Reeling
+02:44:43.7  Fish was inside the bar 100% of the time
+02:44:43.7  Reel finished (150 so far)
+02:44:43.7  Waiting for the item bar
+02:44:44.1  Item bar is back
+02:44:44.6  Casting
+02:44:45.8  Released in the green zone
+02:44:47.0  Shaking
+02:44:47.4  Reeling
+02:44:56.9  Fish was inside the bar 97% of the time
+02:44:56.9  Reel finished (151 so far)
+02:44:56.9  Waiting for the item bar
+02:44:57.2  Item bar is back
+02:44:57.7  Casting
+02:44:59.0  A reel is already running
+02:44:59.0  Reeling
+02:45:04.1  Fish was inside the bar 100% of the time
+02:45:04.1  Reel finished (152 so far)
+02:45:04.1  Waiting for the item bar
+02:45:04.5  Item bar is back
+02:45:05.0  Casting
+02:45:06.2  Released in the green zone
+02:45:07.4  Shaking
+02:45:07.8  Reeling
+02:45:13.2  Fish was inside the bar 100% of the time
+02:45:13.2  Reel finished (153 so far)
+02:45:13.2  Waiting for the item bar
+02:45:13.5  Item bar is back
+02:45:14.1  Casting
+02:45:15.5  Released in the green zone
+02:45:16.7  Shaking
+02:45:17.2  Reeling
+02:45:22.7  Fish was inside the bar 100% of the time
+02:45:22.7  Reel finished (154 so far)
+02:45:22.8  Waiting for the item bar
+02:45:23.1  Item bar is back
+02:45:23.6  Casting
+02:45:25.0  Released in the green zone
+02:45:26.2  Shaking
+02:45:26.6  Reeling
+02:45:31.9  Fish was inside the bar 100% of the time
+02:45:31.9  Reel finished (155 so far)
+02:45:31.9  Waiting for the item bar
+02:45:32.2  Item bar is back
+02:45:32.7  Casting
+02:45:33.7  Released in the green zone
+02:45:35.0  Shaking
+02:45:35.4  Reeling
+02:45:41.4  Fish was inside the bar 100% of the time
+02:45:41.4  Reel finished (156 so far)
+02:45:41.4  Waiting for the item bar
+02:45:41.7  Item bar is back
+02:45:42.2  Casting
+02:45:43.3  Released in the green zone
+02:45:44.5  Shaking
+02:45:45.1  Reeling
+02:45:50.3  Fish was inside the bar 100% of the time
+02:45:50.3  Reel finished (157 so far)
+02:45:50.4  Waiting for the item bar
+02:45:50.7  Item bar is back
+02:45:51.2  Casting
+02:45:55.4  Power meter not found
+02:45:55.5  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-024555.png  fish=False bar=False
+02:45:56.7  Shaking
+02:45:57.4  Reeling
+02:46:02.0  Fish was inside the bar 100% of the time
+02:46:02.0  Reel finished (158 so far)
+02:46:02.0  Waiting for the item bar
+02:46:02.3  Item bar is back
+02:46:02.9  Casting
+02:46:03.9  Released in the green zone
+02:46:05.1  Shaking
+02:46:05.6  Reeling
+02:46:11.3  Fish was inside the bar 100% of the time
+02:46:11.3  Reel finished (159 so far)
+02:46:11.3  Waiting for the item bar
+02:46:11.6  Item bar is back
+02:46:12.2  Casting
+02:46:13.5  Released in the green zone
+02:46:14.7  Shaking
+02:46:15.1  Reeling
+02:46:20.8  Fish was inside the bar 100% of the time
+02:46:20.8  Reel finished (160 so far)
+02:46:20.8  Waiting for the item bar
+02:46:21.1  Item bar is back
+02:46:21.7  Casting
+02:46:23.0  Released in the green zone
+02:46:24.2  Shaking
+02:46:24.8  Reeling
+02:46:29.7  Fish was inside the bar 100% of the time
+02:46:29.7  Reel finished (161 so far)
+02:46:29.7  Waiting for the item bar
+02:46:30.1  Item bar is back
+02:46:30.6  Casting
+02:46:31.9  Released in the green zone
+02:46:33.1  Shaking
+02:46:33.5  Reeling
+02:46:39.1  Fish was inside the bar 100% of the time
+02:46:39.1  Reel finished (162 so far)
+02:46:39.1  Waiting for the item bar
+02:46:39.4  Item bar is back
+02:46:39.9  Casting
+02:46:41.0  Released in the green zone
+02:46:42.2  Shaking
+02:46:42.7  Reeling
+02:46:48.3  Fish was inside the bar 100% of the time
+02:46:48.3  Reel finished (163 so far)
+02:46:48.3  Waiting for the item bar
+02:46:48.6  Item bar is back
+02:46:49.2  Casting
+02:46:50.4  Released in the green zone
+02:46:51.7  Shaking
+02:46:52.2  Reeling
+02:46:59.0  Fish was inside the bar 100% of the time
+02:46:59.0  Reel finished (164 so far)
+02:46:59.0  Waiting for the item bar
+02:46:59.3  Item bar is back
+02:46:59.8  Casting
+02:47:00.8  Released in the green zone
+02:47:02.0  Shaking
+02:47:02.5  Reeling
+02:47:08.1  Fish was inside the bar 100% of the time
+02:47:08.1  Reel finished (165 so far)
+02:47:08.1  Waiting for the item bar
+02:47:08.4  Item bar is back
+02:47:08.9  Casting
+02:47:10.1  Released in the green zone
+02:47:11.4  Shaking
+02:47:11.7  Reeling
+02:47:16.2  Fish was inside the bar 100% of the time
+02:47:16.2  Reel finished (166 so far)
+02:47:16.2  Waiting for the item bar
+02:47:16.5  Item bar is back
+02:47:17.0  Casting
+02:47:18.1  Released in the green zone
+02:47:19.3  Shaking
+02:47:19.8  Reeling
+02:47:25.3  Fish was inside the bar 100% of the time
+02:47:25.3  Reel finished (167 so far)
+02:47:25.4  Waiting for the item bar
+02:47:25.7  Item bar is back
+02:47:26.2  Casting
+02:47:27.2  Released in the green zone
+02:47:28.4  Shaking
+02:47:29.0  Reeling
+02:47:34.1  Fish was inside the bar 100% of the time
+02:47:34.1  Reel finished (168 so far)
+02:47:34.2  Waiting for the item bar
+02:47:34.5  Item bar is back
+02:47:35.0  Casting
+02:47:36.3  Released in the green zone
+02:47:37.5  Shaking
+02:47:38.1  Reeling
+02:47:44.1  Fish was inside the bar 100% of the time
+02:47:44.1  Reel finished (169 so far)
+02:47:44.1  Waiting for the item bar
+02:47:44.5  Item bar is back
+02:47:45.0  Casting
+02:47:46.3  Released in the green zone
+02:47:47.5  Shaking
+02:47:47.9  Reeling
+02:47:52.3  Fish was inside the bar 100% of the time
+02:47:52.3  Reel finished (170 so far)
+02:47:52.3  Waiting for the item bar
+02:47:52.7  Item bar is back
+02:47:53.2  Casting
+02:47:55.6  Released in the green zone
+02:47:56.8  Shaking
+02:47:57.4  Reeling
+02:48:02.1  Fish was inside the bar 100% of the time
+02:48:02.1  Reel finished (171 so far)
+02:48:02.1  Waiting for the item bar
+02:48:02.4  Item bar is back
+02:48:03.0  Casting
+02:48:04.1  Released in the green zone
+02:48:05.3  Shaking
+02:48:05.8  Reeling
+02:48:11.6  Fish was inside the bar 100% of the time
+02:48:11.6  Reel finished (172 so far)
+02:48:11.6  Waiting for the item bar
+02:48:11.9  Item bar is back
+02:48:12.4  Casting
+02:48:14.8  Released in the green zone
+02:48:16.0  Shaking
+02:48:16.5  Reeling
+02:48:21.9  Fish was inside the bar 100% of the time
+02:48:21.9  Reel finished (173 so far)
+02:48:21.9  Waiting for the item bar
+02:48:22.2  Item bar is back
+02:48:22.8  Casting
+02:48:23.8  Released in the green zone
+02:48:25.0  Shaking
+02:48:25.5  Reeling
+02:48:29.9  Fish was inside the bar 100% of the time
+02:48:29.9  Reel finished (174 so far)
+02:48:29.9  Waiting for the item bar
+02:48:30.2  Item bar is back
+02:48:30.7  Casting
+02:48:32.2  Released in the green zone
+02:48:33.5  Shaking
+02:48:34.0  Reeling
+02:48:39.6  Fish was inside the bar 100% of the time
+02:48:39.6  Reel finished (175 so far)
+02:48:39.6  Waiting for the item bar
+02:48:40.0  Item bar is back
+02:48:40.5  Casting
+02:48:41.5  Released in the green zone
+02:48:42.8  Shaking
+02:48:43.3  Reeling
+02:48:47.7  Fish was inside the bar 100% of the time
+02:48:47.7  Reel finished (176 so far)
+02:48:47.8  Waiting for the item bar
+02:48:48.1  Item bar is back
+02:48:48.6  Casting
+02:48:49.6  Released in the green zone
+02:48:50.8  Shaking
+02:48:51.2  Reeling
+02:48:56.9  Fish was inside the bar 100% of the time
+02:48:56.9  Reel finished (177 so far)
+02:48:56.9  Waiting for the item bar
+02:48:57.2  Item bar is back
+02:48:57.7  Casting
+02:48:58.8  Released in the green zone
+02:49:00.0  Shaking
+02:49:00.4  Reeling
+02:49:07.4  Fish was inside the bar 100% of the time
+02:49:07.4  Reel finished (178 so far)
+02:49:07.4  Waiting for the item bar
+02:49:07.7  Item bar is back
+02:49:08.2  Casting
+02:49:09.4  Released in the green zone
+02:49:10.6  Shaking
+02:49:11.1  Reeling
+02:49:16.2  Fish was inside the bar 100% of the time
+02:49:16.2  Reel finished (179 so far)
+02:49:16.3  Waiting for the item bar
+02:49:16.6  Item bar is back
+02:49:17.1  Casting
+02:49:18.3  Released in the green zone
+02:49:19.5  Shaking
+02:49:20.0  Reeling
+02:49:25.4  Fish was inside the bar 100% of the time
+02:49:25.4  Reel finished (180 so far)
+02:49:25.4  Waiting for the item bar
+02:49:25.7  Item bar is back
+02:49:26.2  Casting
+02:49:27.4  Released in the green zone
+02:49:28.6  Shaking
+02:49:29.1  Reeling
+02:49:33.6  Fish was inside the bar 100% of the time
+02:49:33.6  Reel finished (181 so far)
+02:49:33.7  Waiting for the item bar
+02:49:34.0  Item bar is back
+02:49:34.5  Casting
+02:49:35.7  Released in the green zone
+02:49:37.0  Shaking
+02:49:37.6  Reeling
+02:49:42.8  Fish was inside the bar 100% of the time
+02:49:42.8  Reel finished (182 so far)
+02:49:42.8  Waiting for the item bar
+02:49:43.2  Item bar is back
+02:49:43.7  Casting
+02:49:45.1  Released in the green zone
+02:49:46.3  Shaking
+02:49:46.9  Reeling
+02:49:53.5  Fish was inside the bar 100% of the time
+02:49:53.5  Reel finished (183 so far)
+02:49:53.6  Waiting for the item bar
+02:49:53.9  Item bar is back
+02:49:54.4  Casting
+02:49:55.6  Released in the green zone
+02:49:56.8  Shaking
+02:49:57.3  Reeling
+02:50:02.9  Fish was inside the bar 100% of the time
+02:50:02.9  Reel finished (184 so far)
+02:50:03.0  Waiting for the item bar
+02:50:03.3  Item bar is back
+02:50:03.8  Casting
+02:50:06.6  Released in the green zone
+02:50:07.8  Shaking
+02:50:08.2  Reeling
+02:50:12.7  Fish was inside the bar 100% of the time
+02:50:12.7  Reel finished (185 so far)
+02:50:12.7  Waiting for the item bar
+02:50:13.0  Item bar is back
+02:50:13.6  Casting
+02:50:14.7  Released in the green zone
+02:50:15.9  Shaking
+02:50:16.3  Reeling
+02:50:21.7  Fish was inside the bar 100% of the time
+02:50:21.7  Reel finished (186 so far)
+02:50:21.7  Waiting for the item bar
+02:50:22.0  Item bar is back
+02:50:22.5  Casting
+02:50:23.6  Released in the green zone
+02:50:24.8  Shaking
+02:50:25.3  Reeling
+02:50:30.7  Fish was inside the bar 100% of the time
+02:50:30.7  Reel finished (187 so far)
+02:50:30.7  Waiting for the item bar
+02:50:31.0  Item bar is back
+02:50:31.5  Casting
+02:50:32.6  Released in the green zone
+02:50:33.8  Shaking
+02:50:34.3  Reeling
+02:50:39.8  Fish was inside the bar 100% of the time
+02:50:39.8  Reel finished (188 so far)
+02:50:39.8  Waiting for the item bar
+02:50:40.2  Item bar is back
+02:50:40.7  Casting
+02:50:41.9  Released in the green zone
+02:50:43.2  Shaking
+02:50:43.5  Reeling
+02:50:47.8  Fish was inside the bar 100% of the time
+02:50:47.8  Reel finished (189 so far)
+02:50:47.8  Waiting for the item bar
+02:50:48.2  Item bar is back
+02:50:48.7  Casting
+02:50:50.2  Released in the green zone
+02:50:51.4  Shaking
+02:50:51.9  Reeling
+02:50:57.2  Fish was inside the bar 100% of the time
+02:50:57.2  Reel finished (190 so far)
+02:50:57.3  Waiting for the item bar
+02:50:57.6  Item bar is back
+02:50:58.1  Casting
+02:51:02.3  Power meter not found
+02:51:02.4  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-025102.png  fish=False bar=False
+02:51:03.7  Shaking
+02:51:04.3  Reeling
+02:51:08.7  Fish was inside the bar 100% of the time
+02:51:08.7  Reel finished (191 so far)
+02:51:08.8  Waiting for the item bar
+02:51:09.1  Item bar is back
+02:51:09.6  Casting
+02:51:17.0  Released in the green zone
+02:51:18.2  Shaking
+02:51:18.8  Reeling
+02:51:23.9  Fish was inside the bar 100% of the time
+02:51:23.9  Reel finished (192 so far)
+02:51:24.0  Waiting for the item bar
+02:51:24.3  Item bar is back
+02:51:24.8  Casting
+02:51:25.9  Released in the green zone
+02:51:27.1  Shaking
+02:51:27.7  Reeling
+02:51:34.1  Fish was inside the bar 100% of the time
+02:51:34.1  Reel finished (193 so far)
+02:51:34.1  Waiting for the item bar
+02:51:34.5  Item bar is back
+02:51:35.0  Casting
+02:51:37.8  Released in the green zone
+02:51:39.0  Shaking
+02:51:39.5  Reeling
+02:51:46.9  Fish was inside the bar 100% of the time
+02:51:46.9  Reel finished (194 so far)
+02:51:46.9  Waiting for the item bar
+02:51:47.2  Item bar is back
+02:51:47.7  Casting
+02:51:48.2  A reel is already running
+02:51:48.2  Reeling
+02:51:54.0  Fish was inside the bar 100% of the time
+02:51:54.0  Reel finished (195 so far)
+02:51:54.0  Waiting for the item bar
+02:51:54.4  Item bar is back
+02:51:54.9  Casting
+02:52:01.1  Released in the green zone
+02:52:02.4  Shaking
+02:52:02.7  Reeling
+02:52:09.4  Fish was inside the bar 100% of the time
+02:52:09.4  Reel finished (196 so far)
+02:52:09.5  Waiting for the item bar
+02:52:09.8  Item bar is back
+02:52:10.3  Casting
+02:52:13.3  Released in the green zone
+02:52:14.6  Shaking
+02:52:15.1  Reeling
+02:52:20.0  Fish was inside the bar 100% of the time
+02:52:20.0  Reel finished (197 so far)
+02:52:20.0  Waiting for the item bar
+02:52:20.4  Item bar is back
+02:52:20.9  Casting
+02:52:21.3  A reel is already running
+02:52:21.3  Reeling
+02:52:26.5  Fish was inside the bar 100% of the time
+02:52:26.5  Reel finished (198 so far)
+02:52:26.5  Waiting for the item bar
+02:52:26.9  Item bar is back
+02:52:27.4  Casting
+02:52:34.7  Released in the green zone
+02:52:35.9  Shaking
+02:52:36.6  Reeling
+02:52:42.0  Fish was inside the bar 100% of the time
+02:52:42.0  Reel finished (199 so far)
+02:52:42.0  Waiting for the item bar
+02:52:42.4  Item bar is back
+02:52:42.9  Casting
+02:52:47.5  Released in the green zone
+02:52:48.7  Shaking
+02:52:49.1  Reeling
+02:52:54.4  Fish was inside the bar 100% of the time
+02:52:54.4  Reel finished (200 so far)
+02:52:54.4  Waiting for the item bar
+02:52:54.7  Item bar is back
+02:52:55.3  Casting
+02:53:03.2  Released in the green zone
+02:53:04.4  Shaking
+02:53:05.0  Reeling
+02:53:10.6  Fish was inside the bar 100% of the time
+02:53:10.6  Reel finished (201 so far)
+02:53:10.6  Waiting for the item bar
+02:53:10.9  Item bar is back
+02:53:11.5  Casting
+02:53:14.0  Released in the green zone
+02:53:15.2  Shaking
+02:53:15.8  Reeling
+02:53:21.0  Fish was inside the bar 100% of the time
+02:53:21.0  Reel finished (202 so far)
+02:53:21.0  Waiting for the item bar
+02:53:21.3  Item bar is back
+02:53:21.9  Casting
+02:53:29.4  Released in the green zone
+02:53:30.6  Shaking
+02:53:31.2  Reeling
+02:53:37.5  Fish was inside the bar 100% of the time
+02:53:37.5  Reel finished (203 so far)
+02:53:37.5  Waiting for the item bar
+02:53:37.8  Item bar is back
+02:53:38.4  Casting
+02:53:41.0  Released in the green zone
+02:53:42.2  Shaking
+02:53:42.6  Reeling
+02:53:47.0  Fish was inside the bar 100% of the time
+02:53:47.0  Reel finished (204 so far)
+02:53:47.0  Waiting for the item bar
+02:53:47.4  Item bar is back
+02:53:47.9  Casting
+02:53:55.9  Saw the power meter but never got a clean release
+02:53:56.0  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-025355.png  fish=False bar=False
+02:53:57.2  Shaking
+02:53:58.0  Reeling
+02:54:05.9  Fish was inside the bar 100% of the time
+02:54:05.9  Reel finished (205 so far)
+02:54:06.0  Waiting for the item bar
+02:54:06.3  Item bar is back
+02:54:06.8  Casting
+02:54:06.8  A reel is already running
+02:54:06.8  Reeling
+02:54:13.2  Fish was inside the bar 100% of the time
+02:54:13.2  Reel finished (206 so far)
+02:54:13.2  Waiting for the item bar
+02:54:13.5  Item bar is back
+02:54:14.0  Casting
+02:54:14.1  A reel is already running
+02:54:14.1  Reeling
+02:54:20.2  Fish was inside the bar 100% of the time
+02:54:20.2  Reel finished (207 so far)
+02:54:20.3  Waiting for the item bar
+02:54:20.6  Item bar is back
+02:54:21.1  Casting
+02:54:22.0  A reel is already running
+02:54:22.0  Reeling
+02:54:27.1  Fish was inside the bar 100% of the time
+02:54:27.1  Reel finished (208 so far)
+02:54:27.2  Waiting for the item bar
+02:54:27.5  Item bar is back
+02:54:28.0  Casting
+02:54:35.3  Released in the green zone
+02:54:36.5  Shaking
+02:54:37.1  Reeling
+02:54:42.7  Fish was inside the bar 100% of the time
+02:54:42.7  Reel finished (209 so far)
+02:54:42.8  Waiting for the item bar
+02:54:43.1  Item bar is back
+02:54:43.6  Casting
+02:54:45.1  Released in the green zone
+02:54:46.3  Shaking
+02:54:46.8  Reeling
+02:54:51.9  Fish was inside the bar 100% of the time
+02:54:51.9  Reel finished (210 so far)
+02:54:52.0  Waiting for the item bar
+02:54:52.3  Item bar is back
+02:54:52.8  Casting
+02:54:57.0  Power meter not found
+02:54:57.1  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-025457.png  fish=False bar=False
+02:54:58.4  Shaking
+02:54:59.0  Reeling
+02:55:04.1  Fish was inside the bar 100% of the time
+02:55:04.1  Reel finished (211 so far)
+02:55:04.1  Waiting for the item bar
+02:55:04.5  Item bar is back
+02:55:05.0  Casting
+02:55:09.2  Power meter not found
+02:55:10.4  Shaking
+02:55:11.3  Reeling
+02:55:17.4  Fish was inside the bar 100% of the time
+02:55:17.4  Reel finished (212 so far)
+02:55:17.4  Waiting for the item bar
+02:55:17.7  Item bar is back
+02:55:18.3  Casting
+02:55:20.6  Released in the green zone
+02:55:21.8  Shaking
+02:55:22.3  Reeling
+02:55:27.9  Fish was inside the bar 100% of the time
+02:55:27.9  Reel finished (213 so far)
+02:55:28.0  Waiting for the item bar
+02:55:28.3  Item bar is back
+02:55:28.8  Casting
+02:55:36.2  Released in the green zone
+02:55:37.4  Shaking
+02:55:38.0  Reeling
+02:55:46.9  Fish was inside the bar 100% of the time
+02:55:46.9  Reel finished (214 so far)
+02:55:46.9  Waiting for the item bar
+02:55:47.2  Item bar is back
+02:55:47.8  Casting
+02:55:48.9  Released in the green zone
+02:55:50.1  Shaking
+02:55:50.6  Reeling
+02:55:54.8  Fish was inside the bar 100% of the time
+02:55:54.8  Reel finished (215 so far)
+02:55:54.8  Waiting for the item bar
+02:55:55.1  Item bar is back
+02:55:55.6  Casting
+02:55:59.8  Power meter not found
+02:55:59.9  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-025559.png  fish=False bar=False
+02:56:01.1  Shaking
+02:56:01.8  Reeling
+02:56:07.7  Fish was inside the bar 100% of the time
+02:56:07.7  Reel finished (216 so far)
+02:56:07.7  Waiting for the item bar
+02:56:08.0  Item bar is back
+02:56:08.5  Casting
+02:56:12.7  Power meter not found
+02:56:14.0  Shaking
+02:56:14.8  Reeling
+02:56:19.5  Fish was inside the bar 100% of the time
+02:56:19.5  Reel finished (217 so far)
+02:56:19.5  Waiting for the item bar
+02:56:19.9  Item bar is back
+02:56:20.4  Casting
+02:56:28.5  Released in the green zone
+02:56:29.8  Shaking
+02:56:30.4  Reeling
+02:56:35.8  Fish was inside the bar 100% of the time
+02:56:35.8  Reel finished (218 so far)
+02:56:35.8  Waiting for the item bar
+02:56:36.1  Item bar is back
+02:56:36.6  Casting
+02:56:40.9  Power meter not found
+02:56:41.0  Saved C:\Users\Filipino Gangster\Claude Code\Roblox Fisch auto fisher\snapshot-missed-cast-025640.png  fish=False bar=False
+02:56:42.2  Shaking
+02:56:43.0  Reeling
+02:56:48.6  Fish was inside the bar 100% of the time
+02:56:48.6  Reel finished (219 so far)
+02:56:48.6  Waiting for the item bar
+02:56:49.0  Item bar is back
+02:56:49.5  Casting
+02:56:56.8  Released in the green zone
+02:56:58.0  Shaking
+02:56:58.5  Reeling
+02:57:04.3  Fish was inside the bar 100% of the time
+02:57:04.3  Reel finished (220 so far)
+02:57:04.3  Waiting for the item bar
+02:57:04.7  Item bar is back
+02:57:05.2  Casting
+02:57:07.6  Released in the green zone
+02:57:08.8  Shaking
+02:57:09.3  Reeling
+02:57:13.7  Fish was inside the bar 100% of the time
+02:57:13.7  Reel finished (221 so far)
+02:57:13.7  Waiting for the item bar
+02:57:14.1  Item bar is back
+02:57:14.6  Casting
+02:57:17.2  Released in the green zone
+02:57:18.5  Shaking
+02:57:19.0  Reeling
+02:57:24.7  Fish was inside the bar 100% of the time
+02:57:24.7  Reel finished (222 so far)
+02:57:24.7  Waiting for the item bar
+02:57:25.0  Item bar is back
+02:57:25.5  Casting
+02:57:26.8  Released in the green zone
+02:57:28.0  Shaking
+02:57:28.6  Reeling
+02:57:36.8  Fish was inside the bar 96% of the time
+02:57:36.8  Reel finished (223 so far)
+02:57:36.8  Waiting for the item bar
+02:57:37.1  Item bar is back
+02:57:37.6  Casting
+02:57:38.7  Released in the green zone
+02:57:39.9  Shaking
+02:57:40.4  Reeling
+02:57:48.1  Fish was inside the bar 100% of the time
+02:57:48.1  Reel finished (224 so far)
+02:57:48.1  Waiting for the item bar
+02:57:48.4  Item bar is back
+02:57:48.9  Casting
+02:57:51.6  Released in the green zone
+02:57:52.9  Shaking
+02:57:53.5  Reeling
+02:58:00.8  Fish was inside the bar 98% of the time
+02:58:00.8  Reel finished (225 so far)
+02:58:00.9  Waiting for the item bar
+02:58:01.2  Item bar is back
+02:58:01.7  Casting
+02:58:02.8  Released in the green zone
+02:58:04.0  Shaking
+02:58:04.5  Reeling
+02:58:09.0  Fish was inside the bar 100% of the time
+02:58:09.0  Reel finished (226 so far)
+02:58:09.1  Waiting for the item bar
+02:58:09.4  Item bar is back
+02:58:09.9  Casting
+02:58:14.4  Released in the green zone
+02:58:15.6  Shaking
+02:58:16.1  Reeling
+02:58:20.9  Fish was inside the bar 100% of the time
+02:58:20.9  Reel finished (227 so far)
+02:58:20.9  Waiting for the item bar
+02:58:21.2  Item bar is back
+02:58:21.7  Casting
+02:58:24.1  Released in the green zone
+02:58:25.3  Shaking
+02:58:25.8  Reeling
+02:58:31.2  Fish was inside the bar 100% of the time
+02:58:31.2  Reel finished (228 so far)
+02:58:31.2  Waiting for the item bar
+02:58:31.5  Item bar is back
+02:58:32.1  Casting
+02:58:33.2  Released in the green zone
+02:58:34.4  Shaking
+02:58:34.8  Reeling
+02:58:39.5  Fish was inside the bar 100% of the time
+02:58:39.5  Reel finished (229 so far)
+02:58:39.5  Waiting for the item bar
+02:58:39.8  Item bar is back
+02:58:40.4  Casting
+02:58:41.5  Released in the green zone
+02:58:42.7  Shaking
+02:58:43.2  Reeling
+02:58:48.6  Fish was inside the bar 100% of the time
+02:58:48.6  Reel finished (230 so far)
+02:58:48.7  Waiting for the item bar
+02:58:49.0  Item bar is back
+02:58:49.5  Casting
+02:58:50.7  Released in the green zone
+02:58:52.0  Shaking
+02:58:52.4  Reeling
+02:59:04.8  Fish was inside the bar 100% of the time
+02:59:04.8  Reel finished (231 so far)
+02:59:04.8  Waiting for the item bar
+02:59:05.1  Item bar is back
+02:59:05.7  Casting
+02:59:06.7  Released in the green zone
+02:59:07.9  Shaking
+02:59:08.6  Reeling
+02:59:19.5  Fish was inside the bar 100% of the time
+02:59:19.5  Reel finished (232 so far)
+02:59:19.5  Waiting for the item bar
+02:59:19.9  Item bar is back
+02:59:20.4  Casting
+02:59:21.9  Released in the green zone
+02:59:23.1  Shaking
+02:59:23.6  Reeling
+02:59:29.2  Fish was inside the bar 100% of the time
+02:59:29.2  Reel finished (233 so far)
+02:59:29.2  Waiting for the item bar
+02:59:29.5  Item bar is back
+02:59:30.0  Casting
+02:59:31.2  Released in the green zone
+02:59:32.4  Shaking
+02:59:32.9  Reeling
+02:59:40.0  Fish was inside the bar 100% of the time
+02:59:40.0  Reel finished (234 so far)
+02:59:40.1  Waiting for the item bar
+02:59:40.4  Item bar is back
+02:59:40.9  Casting
+02:59:42.1  Released in the green zone
+02:59:43.3  Shaking
+02:59:43.8  Reeling
+02:59:51.3  Fish was inside the bar 100% of the time
+02:59:51.3  Reel finished (235 so far)
+02:59:51.3  Waiting for the item bar
+02:59:51.6  Item bar is back
+02:59:52.2  Casting
+02:59:53.4  Released in the green zone
+02:59:54.6  Shaking
+02:59:55.2  Reeling
+03:00:02.7  Fish was inside the bar 100% of the time
+03:00:02.7  Reel finished (236 so far)
+03:00:02.8  Waiting for the item bar
+03:00:03.1  Item bar is back
+03:00:03.6  Casting
+03:00:04.5  A reel is already running
+03:00:04.5  Reeling
+03:00:13.1  Fish was inside the bar 98% of the time
+03:00:13.1  Reel finished (237 so far)
+03:00:13.1  Waiting for the item bar
+03:00:13.5  Item bar is back
+03:00:14.0  Casting
+03:00:15.0  Released in the green zone
+03:00:16.3  Shaking
+03:00:16.9  Reeling
+03:00:21.5  Fish was inside the bar 100% of the time
+03:00:21.5  Reel finished (238 so far)
+03:00:21.6  Waiting for the item bar
+03:00:21.9  Item bar is back
+03:00:22.4  Casting
+03:00:23.6  Released in the green zone
+03:00:24.8  Shaking
+03:00:25.3  Reeling
+03:00:36.0  Fish was inside the bar 100% of the time
+03:00:36.0  Reel finished (239 so far)
+03:00:36.0  Waiting for the item bar
+03:00:36.4  Item bar is back
+03:00:36.9  Casting
+03:00:38.3  Released in the green zone
+03:00:39.6  Shaking
+03:00:40.0  Reeling
+03:00:50.6  Fish was inside the bar 100% of the time
+03:00:50.6  Reel finished (240 so far)
+03:00:50.6  Waiting for the item bar
+03:00:51.0  Item bar is back
+03:00:51.5  Casting
+03:00:52.5  Released in the green zone
+03:00:53.8  Shaking
+03:00:54.2  Reeling
+03:01:06.3  Paused. Press F6 in Roblox to continue.
