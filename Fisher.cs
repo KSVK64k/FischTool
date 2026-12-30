@@ -28,7 +28,7 @@ public class FisherConfig
     public double[] BarWidths = { 0.48, 0.38, 0.33 };
     // Search areas as fractions of the Roblox window: left, top, right, bottom
     public double[] ReelArea = { 0.29, 0.78, 0.71, 0.92 };
-    public double[] ShakeArea = { 0.21, 0.08, 0.79, 0.74 };
+    public double[] ShakeArea = { 0.02, 0.05, 0.98, 0.95 };
     public double[] CastArea = { 0.30, 0.15, 0.70, 0.85 };
 }
 
@@ -178,6 +178,108 @@ public static class Vision
         return false;
     }
 
+    // Finds the shake button: the word SHAKE in white, centred in a thin light ring on a dark disc.
+    // Checking the ring keeps it from clicking chat, catch messages or menus, which can cancel the cast.
+    public static bool FindShakeButton(int[] px, int w, int h, double scale, out Point hit)
+    {
+        // The thin letters of a small button are grey rather than white.
+        foreach (int white in new[] { 215, 165, 120 }) if (FindShakeButton(px, w, h, scale, white, out hit)) return true;
+        hit = Point.Empty;
+        return false;
+    }
+
+    static bool FindShakeButton(int[] px, int w, int h, double scale, int white, out Point hit)
+    {
+        hit = Point.Empty;
+        // Letters: small separate white shapes.
+        int maxLetter = (int)(80 * scale), minLetter = Math.Max(4, (int)(6 * scale));
+        var seen = new bool[px.Length];
+        var stack = new Stack<int>();
+        var parts = new List<Rectangle>();
+        for (int i = 0; i < px.Length; i++)
+        {
+            if (seen[i] || !IsWhite(px[i], white)) continue;
+            int x0 = w, x1 = 0, y0 = h, y1 = 0;
+            seen[i] = true; stack.Push(i);
+            while (stack.Count > 0)
+            {
+                int k = stack.Pop(), x = k % w, y = k / w;
+                if (x < x0) x0 = x; if (x > x1) x1 = x;
+                if (y < y0) y0 = y; if (y > y1) y1 = y;
+                for (int dy = -1; dy <= 1; dy++)
+                    for (int dx = -1; dx <= 1; dx++)
+                    {
+                        int nx = x + dx, ny = y + dy;
+                        if (nx < 0 || ny < 0 || nx >= w || ny >= h) continue;
+                        int j = ny * w + nx;
+                        if (seen[j] || !IsWhite(px[j], white)) continue;
+                        seen[j] = true; stack.Push(j);
+                    }
+            }
+            if (x1 - x0 < maxLetter && y1 - y0 < maxLetter && y1 - y0 + 1 >= minLetter)
+                parts.Add(new Rectangle(x0, y0, x1 - x0 + 1, y1 - y0 + 1));
+        }
+        // Words: letters side by side at the same height.
+        parts.Sort((a, b) => a.X.CompareTo(b.X));
+        var used = new bool[parts.Count];
+        double best = 0;
+        for (int i = 0; i < parts.Count; i++)
+        {
+            if (used[i]) continue;
+            var word = parts[i];
+            int letters = 1;
+            used[i] = true;
+            for (int j = i + 1; j < parts.Count && parts[j].X - word.Right <= 0.8 * word.Height; j++)
+            {
+                var p = parts[j];
+                int overlap = Math.Min(p.Bottom, word.Bottom) - Math.Max(p.Top, word.Top);
+                if (used[j] || overlap < 0.6 * Math.Max(p.Height, word.Height)) continue;
+                word = Rectangle.Union(word, p);
+                used[j] = true;
+                letters++;
+            }
+            double shape = (double)word.Width / word.Height;
+            if (shape < 2.2 || shape > 5.5 || word.Width < 24 * scale || word.Width > 260 * scale) continue;
+            double ring = Ring(px, w, h, word);
+            if (ring < (white > 200 ? 0.7 : 0.85) || letters < 3 || ring <= best) continue;
+            best = ring;
+            hit = new Point(word.X + word.Width / 2, word.Y + word.Height / 2);
+        }
+        return best > 0;
+    }
+
+    static int Light(int p) { return ((p >> 16) & 255) + ((p >> 8) & 255) + (p & 255); }
+
+    // How complete a thin light circle around the word is, 0 to 1.
+    static double Ring(int[] px, int w, int h, Rectangle word)
+    {
+        const int Steps = 48;
+        double cx = word.X + (word.Width - 1) / 2.0, cy = word.Y + (word.Height - 1) / 2.0, best = 0;
+        int off = Math.Max(3, word.Width / 22);
+        for (int r = (int)(word.Width * 0.54); r <= word.Width * 0.80; r++)
+        {
+            int hits = 0;
+            for (int i = 0; i < Steps; i++)
+            {
+                double a = 2 * Math.PI * i / Steps, dx = Math.Cos(a), dy = Math.Sin(a);
+                int line = 0, inner = -1, outer = -1;
+                for (int k = -2; k <= 2; k++) line = Math.Max(line, At(px, w, h, cx + dx * (r + k), cy + dy * (r + k)));
+                inner = At(px, w, h, cx + dx * (r - off - 2), cy + dy * (r - off - 2));
+                outer = At(px, w, h, cx + dx * (r + off + 1), cy + dy * (r + off + 1));
+                if (inner >= 0 && outer >= 0 && line - inner >= 60 && line - outer >= 60) hits++;
+            }
+            best = Math.Max(best, hits / (double)Steps);
+        }
+        return best;
+    }
+
+    static int At(int[] px, int w, int h, double x, double y)
+    {
+        int ix = (int)Math.Round(x), iy = (int)Math.Round(y);
+        return ix < 0 || iy < 0 || ix >= w || iy >= h ? -1 : Light(px[iy * w + ix]);
+    }
+
+    // Older, looser search, only used while the real button has never been recognised.
     // Finds a compact patch of white (the SHAKE label), ignoring large white areas such as sky or snow.
     public static bool FindShake(int[] px, int w, int h, double scale, FisherConfig c, out Point hit)
     {
@@ -505,6 +607,57 @@ public class Fisher
     [DllImport("user32.dll")] static extern short GetAsyncKeyState(int vk);
 
     const int F6 = 0x75, F7 = 0x76, F8 = 0x77;
+    [DllImport("user32.dll")] static extern bool SetForegroundWindow(IntPtr h);
+    [DllImport("user32.dll")] static extern bool IsIconic(IntPtr h);
+    [DllImport("user32.dll")] static extern bool ShowWindow(IntPtr h, int cmd);
+
+    // For the app window: what is going on, and requests from its buttons. Events come from the fishing thread.
+    public event Action<string> Logged;
+    public volatile string Status = "Paused";
+    public volatile bool Running;
+    public volatile bool Casting;           // a cast is being timed, so nothing else should use the processor
+    public int Reels { get { return reels; } }
+    public int Throws { get { return throws; } }
+    // Time since the first start, pauses included.
+    public TimeSpan Elapsed { get { return elapsed.Elapsed; } }
+    // Pictures of the catch messages and the chat, with the window scale. The receiver disposes them.
+    public Action<Bitmap, Bitmap, double> CatchShown;
+    public int MissedTotal { get { return missedTotal; } }
+    public int FlawlessReels { get { return flawless; } }
+    public int MeasuredReels { get { return measured; } }
+    public double AverageInBar { get { return measured == 0 ? 0 : inBarSum / measured; } }
+    public TimeSpan ActiveTime { get { return active.Elapsed; } }
+    volatile bool startRequest, pauseRequest, quitRequest, snapshotRequest;
+    readonly Stopwatch active = new Stopwatch(), elapsed = new Stopwatch();
+    int throws, missedTotal, flawless, measured;
+    double inBarSum;
+
+    // Call from the button's click, so Windows allows switching to Roblox.
+    public void RequestStart()
+    {
+        if (!FocusRoblox()) { Log("Roblox is not open."); return; }
+        pauseRequest = false;
+        startRequest = true;
+    }
+    public void RequestPause() { startRequest = false; pauseRequest = true; }
+    public void RequestQuit() { quitRequest = true; }
+    public void RequestSnapshot() { if (FocusRoblox()) snapshotRequest = true; else Log("Roblox is not open."); }
+
+    static bool FocusRoblox()
+    {
+        foreach (var p in Process.GetProcesses())
+            using (p)
+            {
+                if (!p.ProcessName.StartsWith("RobloxPlayer", StringComparison.OrdinalIgnoreCase)) continue;
+                IntPtr h = p.MainWindowHandle;
+                if (h == IntPtr.Zero) continue;
+                if (IsIconic(h)) ShowWindow(h, 9);
+                SetForegroundWindow(h);
+                return true;
+            }
+        return false;
+    }
+
     class QuitException : Exception { }
     class PauseException : Exception { }
 
@@ -513,8 +666,9 @@ public class Fisher
     readonly Stopwatch clock = Stopwatch.StartNew();
     bool mouseHeld, f6Was, f7Was;
     int reels, missedCasts, dryCasts;
-    bool hotbarCheck = true;
-    enum Cast { Thrown, Missed, NotReady, Reeling }
+    bool hotbarCheck = true, lineDoubt, buttonKnown, buttonReported;
+    // Waiting: the line is already in the water.
+    enum Cast { Thrown, Missed, NotReady, Reeling, Waiting }
     enum Line { Bite, NotInWater, TimedOut }
 
     public Fisher(FisherConfig cfg, string folder) { this.cfg = cfg; this.folder = folder; }
@@ -523,6 +677,8 @@ public class Fisher
     {
         string line = DateTime.Now.ToString("HH:mm:ss.f") + "  " + s;
         Console.WriteLine(line);
+        var logged = Logged;
+        if (logged != null) logged(line);
         try { System.IO.File.AppendAllText(System.IO.Path.Combine(folder, "fisher-log.txt"), line + "\r\n"); }
         catch (System.IO.IOException) { }
     }
@@ -556,15 +712,15 @@ public class Fisher
     // Checked constantly, so input never goes to another window and hotkeys respond at once.
     Rectangle Check()
     {
-        if ((GetAsyncKeyState(F8) & 0x8000) != 0) throw new QuitException();
-        if (Pressed(F6, ref f6Was)) throw new PauseException();
+        if (quitRequest || (GetAsyncKeyState(F8) & 0x8000) != 0) throw new QuitException();
+        if (Pressed(F6, ref f6Was) || pauseRequest) throw new PauseException();
         var a = RobloxArea();
         if (a.Width < 200 || a.Height < 200)
         {
             Log("Roblox is not the active window.");
             throw new PauseException();
         }
-        if (Pressed(F7, ref f7Was)) Snapshot(a);
+        if (Pressed(F7, ref f7Was) || snapshotRequest) { snapshotRequest = false; Snapshot(a); }
         return a;
     }
 
@@ -643,6 +799,15 @@ public class Fisher
         using (var b = Grab(r)) return Vision.FindHotbar(Pixels(b), r.Width, r.Height, a.Height / 1080.0);
     }
 
+    // Never called while a cast is being timed.
+    void ShowCatch()
+    {
+        var show = CatchShown;
+        if (show == null) return;
+        var a = Check();
+        show(Grab(Part(a, new[] { 0.25, 0.55, 0.75, 0.83 })), Grab(Part(a, new[] { 0.0, 0.10, 0.24, 0.36 })), a.Height / 1080.0);
+    }
+
     bool ReelShowing(Rectangle a) { var s = ReadReel(a); return s.FishFound && s.BarFound; }
 
     // After a catch the game ignores clicks until its item bar is back.
@@ -659,6 +824,7 @@ public class Fisher
         }
         if (seen < 3) Log("Item bar did not come back, trying to cast anyway");
         else Log("Item bar is back");
+        ShowCatch();
         Wait(cfg.AfterCatchMs);
     }
 
@@ -667,9 +833,11 @@ public class Fisher
         var a = Check();
         if (!ReelShowing(a))
         {
+            Status = "Getting ready";
             Log("Waiting for the item bar");
             WaitUntilIdle();
             a = Check();
+            Status = "Casting";
             Log("Casting");
             SetCursorPos(a.X + a.Width / 2, a.Y + a.Height / 2);
             mouse_event(1, 1, 0, 0, UIntPtr.Zero);
@@ -677,12 +845,23 @@ public class Fisher
             var cast = PerfectCast();
             for (int i = 0; i < 4 && cast == Cast.NotReady; i++)
             {
+                // Judged "not in the water" just before, yet the rod will not cast: the line was out after all.
+                if (lineDoubt) { cast = Cast.Waiting; break; }
                 Log("The game was not ready to cast, trying again");
-                Wait(700);
-                cast = PerfectCast();
+                for (int k = 0; k < 7 && cast == Cast.NotReady; k++) { Wait(100); if (ButtonShowing(Check())) cast = Cast.Waiting; }
+                if (cast == Cast.NotReady) cast = PerfectCast();
             }
+            if (lineDoubt && (cast == Cast.Waiting || cast == Cast.Reeling))
+            {
+                hotbarCheck = false;
+                Log("The line was in the water after all, so no longer judging that by the item bar");
+            }
+            lineDoubt = false;
+            if (cast == Cast.Waiting) Log("The line is already out");
+            if (cast == Cast.Missed || cast == Cast.NotReady) missedTotal++;
+            if (cast == Cast.Missed || cast == Cast.Thrown) throws++;      // a missed meter still throws the line
             if (cast == Cast.Thrown) { missedCasts = 0; Log("Released in the green zone"); }
-            else if (cast != Cast.Reeling && ++missedCasts >= 3)
+            else if (cast != Cast.Reeling && cast != Cast.Waiting && ++missedCasts >= 3)
             {
                 Log("Could not read the power meter 3 times in a row, so stopping instead of making bad casts.");
                 missedCasts = 0;
@@ -691,10 +870,11 @@ public class Fisher
             if (cast == Cast.NotReady) return;
             if (cast != Cast.Reeling)
             {
-                Wait(cfg.AfterCastMs);
+                ShowCatch();
                 var line = Shake();
                 if (line != Line.Bite)
                 {
+                    lineDoubt = line == Line.NotInWater;
                     Log(line == Line.NotInWater ? "The line is not in the water, recasting" : "No bite before the timeout, recasting");
                     if (++dryCasts >= 3)
                     {
@@ -711,6 +891,7 @@ public class Fisher
         reels++;
         Log("Reel finished (" + reels + " so far)");
     }
+
     // Movement of the latest cast or reel only, for tuning.
     void Save(string name, System.Text.StringBuilder trace)
     {
@@ -719,6 +900,13 @@ public class Fisher
     }
 
     Cast PerfectCast()
+    {
+        Casting = true;
+        try { return TimeCast(); }
+        finally { Casting = false; }
+    }
+
+    Cast TimeCast()
     {
         double lead = cfg.CastLeadMs / 1000.0;
         long end = clock.ElapsedMilliseconds + cfg.CastTimeoutMs;
@@ -739,7 +927,7 @@ public class Fisher
                 if (clock.Elapsed.TotalSeconds - began > 2)
                 {
                     bool idle = Hotbar(a);
-                    if (idle) { Hold(false); return Cast.NotReady; }
+                    if (idle) { Hold(false); return ButtonShowing(a) ? Cast.Waiting : Cast.NotReady; }
                     // The bar takes about a second to rise, so by now the meter is not going to be found.
                     if (clock.Elapsed.TotalSeconds - began > 4) break;
                 }
@@ -774,16 +962,31 @@ public class Fisher
         return Cast.Missed;
     }
 
+    bool FindButton(Rectangle a, out Point p)
+    {
+        var r = Part(a, cfg.ShakeArea);
+        using (var b = Grab(r))
+            if (!Vision.FindShakeButton(Pixels(b), r.Width, r.Height, a.Height / 1080.0, out p)) return false;
+        p.Offset(r.Location);
+        return buttonKnown = true;
+    }
+
+    bool ButtonShowing(Rectangle a) { Point p; return FindButton(a, out p); }
+
     // Waits for a bite, clicking shake buttons. Also checks that the line stayed out: if the item bar
     // comes back, the cast did not land in water.
     Line Shake()
     {
+        Status = "Waiting for a bite";
         Log("Shaking");
         bool nav = cfg.ShakeMode.Equals("Navigation", StringComparison.OrdinalIgnoreCase);
+        if (nav) Wait(cfg.AfterCastMs);
         if (nav) Tap((byte)(VkKeyScan(cfg.NavigationKey[0]) & 0xFF));
         long end = clock.ElapsedMilliseconds + cfg.ShakeTimeoutMs, nextAction = 0, lastClick = 0;
         Point last = Point.Empty;
-        int seen = 0;
+        int seen = 0, clicks = 0;
+        // The line needs a moment to land. Shake buttons are clicked from the start.
+        long began = clock.ElapsedMilliseconds, landed = began + (nav ? 0 : cfg.AfterCastMs);
         // If this check stops two casts in a row, wait the next one out, in case the item bar is
         // simply always visible in this setup.
         bool testing = hotbarCheck && dryCasts >= 2, watch = hotbarCheck && !testing;
@@ -797,11 +1000,12 @@ public class Fisher
             if (seen >= 2)
             {
                 if (testing && idleSeen) { hotbarCheck = false; Log("Item bar stays visible here, so not using it to check the line"); }
+                if (clicks > 0) Log("Clicked " + clicks + (clicks == 1 ? " shake prompt" : " shake prompts"));
                 return Line.Bite;
             }
 
             long now = clock.ElapsedMilliseconds;
-            if (seen == 0 && now >= nextLook)
+            if (seen == 0 && now >= landed && clicks == 0 && now >= nextLook)
             {
                 nextLook = now + 200;
                 if (!Hotbar(a)) idleSince = -1;
@@ -814,16 +1018,22 @@ public class Fisher
                 if (nav) Tap(0x0D);
                 else
                 {
-                    var r = Part(a, cfg.ShakeArea);
                     Point p;
-                    bool found;
-                    using (var b = Grab(r)) found = Vision.FindShake(Pixels(b), r.Width, r.Height, a.Height / 1080.0, cfg, out p);
+                    bool found = FindButton(a, out p);
+                    if (!found && !buttonKnown && now > landed + 3000)
+                    {
+                        // Perhaps it looks different here: keep a picture, and try the older search.
+                        if (!buttonReported) { buttonReported = true; Log("No shake prompt recognised yet"); Snapshot(a, "no-shake-"); }
+                        var r = Part(a, new[] { 0.21, 0.08, 0.79, 0.62 });
+                        using (var b = Grab(r)) found = Vision.FindShake(Pixels(b), r.Width, r.Height, a.Height / 1080.0, cfg, out p);
+                        p.Offset(r.Location);
+                    }
                     // Same spot again: only retry after a pause, in case the first click missed.
                     bool same = Math.Abs(p.X - last.X) + Math.Abs(p.Y - last.Y) < 15;
                     if (found && (!same || now - lastClick > 700))
                     {
-                        last = p; lastClick = now;
-                        SetCursorPos(r.X + p.X, r.Y + p.Y);
+                        last = p; lastClick = now; clicks++;
+                        SetCursorPos(p.X, p.Y);
                         mouse_event(1, 1, 0, 0, UIntPtr.Zero);
                         Thread.Sleep(20);
                         Hold(true);
@@ -839,6 +1049,7 @@ public class Fisher
 
     void Reel()
     {
+        Status = "Reeling";
         Log("Reeling");
         const double TrackShare = 0.963;    // the reel track fills about this much of ReelArea
         var expected = Array.ConvertAll(cfg.BarWidths, f => f * TrackShare * Part(Check(), cfg.ReelArea).Width);
@@ -870,6 +1081,12 @@ public class Fisher
         }
         Hold(false);
         Save("last-reel.csv", trace);
+        if (frames > 0)
+        {
+            measured++;
+            inBarSum += 100.0 * inside / frames;
+            if (inside == frames) flawless++;
+        }
         if (frames > 0) Log("Fish was inside the bar " + 100 * inside / frames + "% of the time");
     }
 
@@ -879,36 +1096,49 @@ public class Fisher
         try { System.IO.File.Delete(System.IO.Path.Combine(folder, "fisher-log.txt")); }     // this run only
         catch (System.IO.IOException) { }
         Log("Ready. In Roblox: F6 start/pause, F7 snapshot, F8 quit.");
-        bool running = false;
+        long startBy = 0;       // waiting for Roblox to come to the front after the Start button
         try
         {
             while (true)
             {
                 try
                 {
-                    if (running) { FishOnce(); continue; }
-                    if ((GetAsyncKeyState(F8) & 0x8000) != 0) return;
-                    if (Pressed(F6, ref f6Was))
+                    if (Running) { FishOnce(); continue; }
+                    if (quitRequest || (GetAsyncKeyState(F8) & 0x8000) != 0) return;
+                    pauseRequest = false;
+                    if (startRequest) { startRequest = false; startBy = clock.ElapsedMilliseconds + 3000; Status = "Switching to Roblox"; }
+                    bool key = Pressed(F6, ref f6Was), front = !RobloxArea().IsEmpty;
+                    if (front && (key || startBy > 0)) { startBy = 0; Running = true; active.Start(); elapsed.Start(); Status = "Starting"; Log("Started"); }
+                    else if (key || (startBy > 0 && clock.ElapsedMilliseconds > startBy))
                     {
-                        if (RobloxArea().IsEmpty) Log("Click into Roblox first, then press F6.");
-                        else { running = true; Log("Started"); }
+                        startBy = 0;
+                        Status = "Paused";
+                        Log("Click into Roblox first, then press F6.");
                     }
-                    if (Pressed(F7, ref f7Was))
+                    if (Pressed(F7, ref f7Was) || snapshotRequest)
                     {
                         var a = RobloxArea();
-                        if (!a.IsEmpty) Snapshot(a);
+                        if (!a.IsEmpty) { snapshotRequest = false; Snapshot(a); }
                     }
                     Thread.Sleep(20);
                 }
-                catch (PauseException)
-                {
-                    Hold(false);
-                    running = false;
-                    Log("Paused. Press F6 in Roblox to continue.");
-                }
+                catch (PauseException) { Pause("Paused. Press F6 in Roblox to continue."); }
+                // For example the screen cannot be captured while Windows is locked.
+                catch (System.ComponentModel.Win32Exception e) { Pause("Paused, Windows reported: " + e.Message); }
+                catch (ExternalException e) { Pause("Paused, Windows reported: " + e.Message); }
             }
         }
         catch (QuitException) { }
-        finally { Hold(false); Log("Stopped"); }
+        finally { Hold(false); Running = false; active.Stop(); elapsed.Stop(); Status = "Stopped"; Log("Stopped"); }
+    }
+
+    void Pause(string why)
+    {
+        Hold(false);
+        Running = false;
+        pauseRequest = snapshotRequest = false;
+        active.Stop();
+        Status = "Paused";
+        Log(why);
     }
 }

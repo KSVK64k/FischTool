@@ -9,4 +9,7 @@ foreach ($p in $json.PSObject.Properties) {
     else { $cfg.($p.Name) = $p.Value }
 }
 if ($CheckOnly) { return $cfg }
+$first = $false
+$lock = New-Object Threading.Mutex $true, 'FischAutoFisher', ([ref]$first)
+if (-not $first) { 'The auto fisher is already running. Close it first.'; return }
 (New-Object Fisher $cfg, $PSScriptRoot).Run()
