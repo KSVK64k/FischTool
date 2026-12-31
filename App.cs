@@ -382,7 +382,7 @@ public class MainWindow : Window
         row.Children.Add(nav);
         panel.Children.Add(new TextBlock { Text = "Shaking", Foreground = Look.Brush("#E8EEF0") });
         panel.Children.Add(row);
-        panel.Children.Add(new TextBlock { Text = "UI navigation presses Enter instead. Turn it on in Roblox's settings first.",
+        panel.Children.Add(new TextBlock { Text = "UI navigation only presses Enter. It expects UI navigation to be on in Roblox already.",
             Foreground = Look.Brush("#93A3AB"), FontSize = 12, TextWrapping = TextWrapping.Wrap });
     }
 }
