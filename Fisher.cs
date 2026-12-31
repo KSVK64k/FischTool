@@ -16,8 +16,8 @@ public class FisherConfig
     public int AfterCatchMs = 500;          // extra pause once the item bar is back after a catch
     public int ShakeTimeoutMs = 20000;
     public string ShakeMode = "Click";      // "Click" or "Navigation"
-    public string NavigationKey = "\\";
-    public int ShakeIntervalMs = 80;
+    public int ShakeIntervalMs = 80;        // Click mode: time between looks for the button
+    public int EnterIntervalMs = 250;       // Navigation mode: time between Enter presses (4 per second)
     public int FishColor = 0x434B5B;
     public int FishTolerance = 6;
     public int WhiteMin = 235;
@@ -603,7 +603,6 @@ public class Fisher
     [DllImport("user32.dll")] static extern void mouse_event(uint f, int x, int y, uint d, UIntPtr e);
     [DllImport("user32.dll")] static extern void keybd_event(byte vk, byte scan, uint f, UIntPtr e);
     [DllImport("user32.dll")] static extern uint MapVirtualKey(uint code, uint type);
-    [DllImport("user32.dll")] static extern short VkKeyScan(char c);
     [DllImport("user32.dll")] static extern short GetAsyncKeyState(int vk);
 
     const int F6 = 0x75, F7 = 0x76, F8 = 0x77;
@@ -980,8 +979,8 @@ public class Fisher
         Status = "Waiting for a bite";
         Log("Shaking");
         bool nav = cfg.ShakeMode.Equals("Navigation", StringComparison.OrdinalIgnoreCase);
+        // UI navigation is assumed to be on already. Its key is a toggle, so pressing it here could turn it off.
         if (nav) Wait(cfg.AfterCastMs);
-        if (nav) Tap((byte)(VkKeyScan(cfg.NavigationKey[0]) & 0xFF));
         long end = clock.ElapsedMilliseconds + cfg.ShakeTimeoutMs, nextAction = 0, lastClick = 0;
         Point last = Point.Empty;
         int seen = 0, clicks = 0;
@@ -1014,7 +1013,9 @@ public class Fisher
             }
             if (seen == 0 && now >= nextAction)
             {
-                nextAction = now + cfg.ShakeIntervalMs;
+                // Counted from when this one was due, so slow screen reads do not lower the rate.
+                int every = nav ? cfg.EnterIntervalMs : cfg.ShakeIntervalMs;
+                nextAction = (nav && now - nextAction < every ? nextAction : now) + every;
                 if (nav) Tap(0x0D);
                 else
                 {
